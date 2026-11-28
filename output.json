@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-11-28T13:40:04.278806+00:00",
+  "generated_at": "2026-11-28T21:17:46.130677+00:00",
   "max_age_hours": 12,
-  "count": 7,
+  "count": 2,
   "items": [
+    {
+      "title": "Nehoda medzi Hronovcami a Malými Ludincami uzavrela cestu",
+      "link": "https://www.nitrak.sk/clanky/12712/medzi-hronovcami-a-malymi-ludincami-doslo-k-dopravnej-nehode-usek-je-neprejazdny",
+      "time": "2026-11-28T14:30:00+00:00",
+      "cat": "nehoda",
+      "region": "nitriansky",
+      "src": "nitrak.sk",
+      "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/02_aktualne.webp"
+    },
     {
       "title": "Pri Trebišove sa prevrátilo nákladné auto, cesta je neprejazdná",
       "link": "https://www.kosicak.sk/clanky/15204/foto-vazna-nehoda-pri-trebisove-nakladne-auto-narazilo-do-oplotenia-domu-a-prevratilo-sa-hlasia-dvoch-zranenych",
@@ -11,60 +20,6 @@
       "region": "kosicky",
       "src": "kosicak.sk",
       "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/2026-11/1795868534-foto-vazna-nehoda-pri-trebisove-nakladne-auto-narazilo-do-oplotenia-domu-a-prevratilo-sa-hlasia-dvoch-zranenyc.webp"
-    },
-    {
-      "title": "Vodič pri Slovenskej Ľupči dostal podmienku za smrť Sofie",
-      "link": "https://www.bystricak.sk/clanky/13970/vodic-za-tragicku-nehodu-pri-slovenskej-lupci-dostal-podmienku-zomrela-pri-nej-5-rocna-sofia",
-      "time": "2026-11-28T10:20:00+00:00",
-      "cat": "nehoda",
-      "region": "banskobystricky",
-      "src": "bystricak.sk",
-      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-11/1795861211-vodic-za-tragicku-nehodu-pri-slovenskej-lupci-dostal-podmienku-zomrela-pri-nej-5rocna-sofia.webp"
-    },
-    {
-      "title": "Nehoda na križovatke v Leviciach, premávku riadi polícia",
-      "link": "https://www.nitrak.sk/clanky/12711/na-svetelnej-krizovatke-v-leviciach-doslo-k-dopravnej-nehode-premavku-riadi-policia",
-      "time": "2026-11-28T09:45:00+00:00",
-      "cat": "nehoda",
-      "region": "nitriansky",
-      "src": "nitrak.sk",
-      "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/02_aktualne.webp"
-    },
-    {
-      "title": "Hasiči zasahovali po požiari strechy rodinného domu v obci Kuchyňa",
-      "link": "https://www.teraz.sk/regiony/hasici-zasahovali-po-poziari-strechy-r/1011219-clanok.html",
-      "time": "2026-11-28T09:35:00+00:00",
-      "cat": "poziar",
-      "region": "bratislavsky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Požiar rodinného domu v Kuchyni spôsobil škodu 100-tisíc eur",
-      "link": "https://www.aktuality.sk/clanok/ePPNxmv/poziar-rodinneho-domu-v-kuchyni-sposobil-skodu-100-tisic-eur/",
-      "time": "2026-11-28T09:23:43+00:00",
-      "cat": "poziar",
-      "region": "bratislavsky",
-      "src": "aktuality.sk",
-      "image": "https://img.aktuality.sk/foto/ilustracna-snimka/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/_FuktkpTURBXy9lYTgxOWMzMTNhZWI0ZTU1MDEwNjdlYmRlNDc1OGEzYi5qcGeSlQMAzIzNEZTNCeOVAs0H0ADCww?st=SqB-VNoPVjignEl86pAyAHt4E44-heKTIUdrzzXDcV0&ts=1795820400&e=0"
-    },
-    {
-      "title": "FOTO: V Kuchyni horel rodinný dom. Škody dosiahli až 100-tisíc eur",
-      "link": "https://www.bratislavak.sk/clanky/16583/foto-v-kuchyni-vypukol-vecerny-poziar-rodinneho-domu-plamene-zasiahli-strechu-skody-odhadli-na-100-tisic-eur",
-      "time": "2026-11-28T08:45:00+00:00",
-      "cat": "poziar",
-      "region": "bratislavsky",
-      "src": "bratislavak.sk",
-      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-11/1795854830-foto-v-kuchyni-vypukol-vecerny-poziar-rodinneho-domu-plamene-zasiahli-strechu-skody-odhadli-na-100tisic-eur.webp"
-    },
-    {
-      "title": "Zmizla 15-ročná Diana z Giraltoviec. Polícia prosí o pomoc",
-      "link": "https://www.presovak.sk/clanky/16487/policia-patra-po-len-15-rocnej-diane-z-giraltoviec-naposledy-ju-videli-na-autobusovej-stanici-domov-neprisla",
-      "time": "2026-11-28T08:30:00+00:00",
-      "cat": "patranie",
-      "region": "presovsky",
-      "src": "presovak.sk",
-      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/2026-11/1795854354-policia-patra-po-len-15rocnej-diane-z-giraltoviec-naposledy-ju-videli-na-autobusovej-stanici-domov-neprisla.webp"
     }
   ]
 }

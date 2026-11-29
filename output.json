@@ -1,43 +1,52 @@
 {
-  "generated_at": "2026-11-29T10:12:58.926234+00:00",
+  "generated_at": "2026-11-29T18:40:50.617814+00:00",
   "max_age_hours": 12,
-  "count": 4,
+  "count": 5,
   "items": [
     {
-      "title": "V MARTINE HORELO: Požiar spôsobil škodu za 300-tisíc eur",
-      "link": "https://www.teraz.sk/regiony/v-martine-horelo-poziar-sposobil-sko/1011371-clanok.html",
-      "time": "2026-11-29T09:59:00+00:00",
-      "cat": "poziar",
-      "region": "zilinsky",
-      "src": "teraz.sk",
-      "image": null
+      "title": "Auto zišlo do poľa medzi Trsteným a Ždaňou",
+      "link": "https://www.kosicak.sk/clanky/15210/video-havaria-medzi-obcami-trstene-pri-hornade-a-zdana-auto-skoncilo-v-poli",
+      "time": "2026-11-29T15:01:00+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "kosicak.sk",
+      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/2026-11/1795964574-video-havaria-medzi-obcami-trstene-pri-hornade-a-zdana-auto-skoncilo-v-poli.webp"
     },
     {
-      "title": "Požiar prístavby domu v Martine spôsobil škodu vo výške 300-tisíc eur",
-      "link": "https://www.zilinak.sk/clanky/44322/foto-plamene-pohltili-pristavbu-rodinneho-domu-v-martine-majitelom-vznikla-predbezna-skoda-vo-vyske-300-tisic-eur",
-      "time": "2026-11-29T08:30:00+00:00",
+      "title": "Požiar v Banskej Bystrici zničil tri vozidlá v autodielni, škodám čelia aj ďalšie",
+      "link": "https://www.bystricak.sk/clanky/13972/nestastna-noc-v-banskej-bystrici-plamene-pohltili-vozidla-v-autodielni-zhoreli-tri-auta-dalsie-poskodilo-teplo",
+      "time": "2026-11-29T13:00:00+00:00",
       "cat": "poziar",
-      "region": "zilinsky",
-      "src": "zilinak.sk",
-      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-11/1795940726-foto-plamene-pohltili-pristavbu-rodinneho-domu-v-martine-majitelom-vznikla-predbezna-skoda-vo-vyske-300tisic-e.webp"
+      "region": "banskobystricky",
+      "src": "bystricak.sk",
+      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-11/1795949692-nestastna-noc-v-banskej-bystrici-plamene-pohltili-vozidla-v-autodielni-zhoreli-tri-auta-dalsie-poskodilo-teplo.webp"
     },
     {
-      "title": "Katastrofálny požiar rodinného domu v Martine: Škoda 300-tisíc eur, čo sa stalo?",
-      "link": "https://www1.pluska.sk/krimi/katastrofalny-poziar-rodinneho-domu-v-martine-skoda-300-tisic-eur-co-sa-stalo",
-      "time": "2026-11-29T00:00:00+00:00",
-      "cat": "poziar",
-      "region": "zilinsky",
-      "src": "www1.pluska.sk",
-      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/94b/94b0fa76-03ce-484b-a5b7-e21df50613a2.webp"
+      "title": "Nehoda medzi Kežmarkom a Huncovcami zablokovala cestu I/66, využite obchádzkovú trasu",
+      "link": "https://www.presovak.sk/clanky/16493/vodici-pozor-na-nehodu-medzi-kezmarkom-a-huncovcami-premavku-riadi-policia-vyuzite-obchadzkovu-trasu",
+      "time": "2026-11-29T11:28:00+00:00",
+      "cat": "nehoda",
+      "region": "presovsky",
+      "src": "presovak.sk",
+      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/2026-11/1795951695-vodici-pozor-na-nehodu-medzi-kezmarkom-a-huncovcami-premavku-riadi-policia-vyuzite-obchadzkovu-trasu.webp"
     },
     {
-      "title": "Oravčanka Tatiana (39) zachraňuje životy ľudí i zvierat: Štát nás prehliada, vraví",
-      "link": "https://www1.pluska.sk/regiony/oravcanka-tatiana-39-zachranuje-zivoty-ludi-i-zvierat-stat-nas-prehliada-vravi",
-      "time": "2026-11-29T00:00:00+00:00",
+      "title": "Polícia pátra po nezvestnej Erike Trnkovej z Galanty",
+      "link": "https://www.trnavak.sk/clanky/13138/nezvestna-38-rocna-erika-z-galanty-je-nezvestna-uz-par-dni-patra-po-nej-policia-nevideli-ste-ju",
+      "time": "2026-11-29T11:00:00+00:00",
       "cat": "patranie",
-      "region": "zilinsky",
-      "src": "www1.pluska.sk",
-      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/40e/40e80e7f-57fa-4ea5-851c-c265cd3c86f5.webp"
+      "region": "trnavsky",
+      "src": "trnavak.sk",
+      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-11/1795949503-nezvestna-38rocna-erika-z-galanty-je-nezvestna-uz-par-dni-patra-po-nej-policia-nevideli-ste-ju.webp"
+    },
+    {
+      "title": "Požiar domu v Ožďanoch spôsobil predbežnú škodu vo výške 30-tisíc eur, proti plameňom bojovalo takmer 20 hasičov",
+      "link": "https://www.bystricak.sk/clanky/13974/video-v-obci-pri-rimavskej-sobote-doslo-k-rozsiahlemu-poziaru-rodinneho-domu-skody-sa-pohybuju-v-desattisicoch-eur",
+      "time": "2026-11-29T11:00:00+00:00",
+      "cat": "poziar",
+      "region": "banskobystricky",
+      "src": "bystricak.sk",
+      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-11/1795949027-video-v-obci-pri-rimavskej-sobote-doslo-k-rozsiahlemu-poziaru-rodinneho-domu-skody-sa-pohybuju-v-desattisicoch.webp"
     }
   ]
 }

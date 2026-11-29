@@ -1,16 +1,43 @@
 {
-  "generated_at": "2026-11-29T02:07:42.343101+00:00",
+  "generated_at": "2026-11-29T10:12:58.926234+00:00",
   "max_age_hours": 12,
-  "count": 1,
+  "count": 4,
   "items": [
     {
-      "title": "Nehoda medzi Hronovcami a Malými Ludincami uzavrela cestu",
-      "link": "https://www.nitrak.sk/clanky/12712/medzi-hronovcami-a-malymi-ludincami-doslo-k-dopravnej-nehode-usek-je-neprejazdny",
-      "time": "2026-11-28T14:30:00+00:00",
-      "cat": "nehoda",
-      "region": "nitriansky",
-      "src": "nitrak.sk",
-      "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/02_aktualne.webp"
+      "title": "V MARTINE HORELO: Požiar spôsobil škodu za 300-tisíc eur",
+      "link": "https://www.teraz.sk/regiony/v-martine-horelo-poziar-sposobil-sko/1011371-clanok.html",
+      "time": "2026-11-29T09:59:00+00:00",
+      "cat": "poziar",
+      "region": "zilinsky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Požiar prístavby domu v Martine spôsobil škodu vo výške 300-tisíc eur",
+      "link": "https://www.zilinak.sk/clanky/44322/foto-plamene-pohltili-pristavbu-rodinneho-domu-v-martine-majitelom-vznikla-predbezna-skoda-vo-vyske-300-tisic-eur",
+      "time": "2026-11-29T08:30:00+00:00",
+      "cat": "poziar",
+      "region": "zilinsky",
+      "src": "zilinak.sk",
+      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-11/1795940726-foto-plamene-pohltili-pristavbu-rodinneho-domu-v-martine-majitelom-vznikla-predbezna-skoda-vo-vyske-300tisic-e.webp"
+    },
+    {
+      "title": "Katastrofálny požiar rodinného domu v Martine: Škoda 300-tisíc eur, čo sa stalo?",
+      "link": "https://www1.pluska.sk/krimi/katastrofalny-poziar-rodinneho-domu-v-martine-skoda-300-tisic-eur-co-sa-stalo",
+      "time": "2026-11-29T00:00:00+00:00",
+      "cat": "poziar",
+      "region": "zilinsky",
+      "src": "www1.pluska.sk",
+      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/94b/94b0fa76-03ce-484b-a5b7-e21df50613a2.webp"
+    },
+    {
+      "title": "Oravčanka Tatiana (39) zachraňuje životy ľudí i zvierat: Štát nás prehliada, vraví",
+      "link": "https://www1.pluska.sk/regiony/oravcanka-tatiana-39-zachranuje-zivoty-ludi-i-zvierat-stat-nas-prehliada-vravi",
+      "time": "2026-11-29T00:00:00+00:00",
+      "cat": "patranie",
+      "region": "zilinsky",
+      "src": "www1.pluska.sk",
+      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/40e/40e80e7f-57fa-4ea5-851c-c265cd3c86f5.webp"
     }
   ]
 }

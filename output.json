@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T21:17:46.130677+00:00",
+  "generated_at": "2026-11-29T02:07:42.343101+00:00",
   "max_age_hours": 12,
-  "count": 2,
+  "count": 1,
   "items": [
     {
       "title": "Nehoda medzi Hronovcami a Malými Ludincami uzavrela cestu",
@@ -11,15 +11,6 @@
       "region": "nitriansky",
       "src": "nitrak.sk",
       "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/02_aktualne.webp"
-    },
-    {
-      "title": "Pri Trebišove sa prevrátilo nákladné auto, cesta je neprejazdná",
-      "link": "https://www.kosicak.sk/clanky/15204/foto-vazna-nehoda-pri-trebisove-nakladne-auto-narazilo-do-oplotenia-domu-a-prevratilo-sa-hlasia-dvoch-zranenych",
-      "time": "2026-11-28T11:04:00+00:00",
-      "cat": "nehoda",
-      "region": "kosicky",
-      "src": "kosicak.sk",
-      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/2026-11/1795868534-foto-vazna-nehoda-pri-trebisove-nakladne-auto-narazilo-do-oplotenia-domu-a-prevratilo-sa-hlasia-dvoch-zranenyc.webp"
     }
   ]
 }

@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-11-29T18:40:50.617814+00:00",
+  "generated_at": "2026-11-30T00:45:56.142103+00:00",
   "max_age_hours": 12,
-  "count": 5,
+  "count": 3,
   "items": [
+    {
+      "title": "Tragická nehoda uzavrela cestu I/16 pri Košiciach, obchádzka vedie cez Hanisku",
+      "link": "https://korzar.sme.sk/kosice/c/tragicka-nehoda-uzavrela-cestu-i-16-pri-kosiciach-obchadzka-vedie-cez-hanisku?utm_source=rss&utm_medium=feed&utm_campaign=korzar-rss",
+      "time": "2026-11-29T20:48:41+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "korzar.sme.sk",
+      "image": "https://image.smedata.sk/image/w660-h440/01a2290f-71f2-7bee-96ed-c8f4ebd8316e.jpg"
+    },
     {
       "title": "Auto zišlo do poľa medzi Trsteným a Ždaňou",
       "link": "https://www.kosicak.sk/clanky/15210/video-havaria-medzi-obcami-trstene-pri-hornade-a-zdana-auto-skoncilo-v-poli",
@@ -20,33 +29,6 @@
       "region": "banskobystricky",
       "src": "bystricak.sk",
       "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-11/1795949692-nestastna-noc-v-banskej-bystrici-plamene-pohltili-vozidla-v-autodielni-zhoreli-tri-auta-dalsie-poskodilo-teplo.webp"
-    },
-    {
-      "title": "Nehoda medzi Kežmarkom a Huncovcami zablokovala cestu I/66, využite obchádzkovú trasu",
-      "link": "https://www.presovak.sk/clanky/16493/vodici-pozor-na-nehodu-medzi-kezmarkom-a-huncovcami-premavku-riadi-policia-vyuzite-obchadzkovu-trasu",
-      "time": "2026-11-29T11:28:00+00:00",
-      "cat": "nehoda",
-      "region": "presovsky",
-      "src": "presovak.sk",
-      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/2026-11/1795951695-vodici-pozor-na-nehodu-medzi-kezmarkom-a-huncovcami-premavku-riadi-policia-vyuzite-obchadzkovu-trasu.webp"
-    },
-    {
-      "title": "Polícia pátra po nezvestnej Erike Trnkovej z Galanty",
-      "link": "https://www.trnavak.sk/clanky/13138/nezvestna-38-rocna-erika-z-galanty-je-nezvestna-uz-par-dni-patra-po-nej-policia-nevideli-ste-ju",
-      "time": "2026-11-29T11:00:00+00:00",
-      "cat": "patranie",
-      "region": "trnavsky",
-      "src": "trnavak.sk",
-      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-11/1795949503-nezvestna-38rocna-erika-z-galanty-je-nezvestna-uz-par-dni-patra-po-nej-policia-nevideli-ste-ju.webp"
-    },
-    {
-      "title": "Požiar domu v Ožďanoch spôsobil predbežnú škodu vo výške 30-tisíc eur, proti plameňom bojovalo takmer 20 hasičov",
-      "link": "https://www.bystricak.sk/clanky/13974/video-v-obci-pri-rimavskej-sobote-doslo-k-rozsiahlemu-poziaru-rodinneho-domu-skody-sa-pohybuju-v-desattisicoch-eur",
-      "time": "2026-11-29T11:00:00+00:00",
-      "cat": "poziar",
-      "region": "banskobystricky",
-      "src": "bystricak.sk",
-      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-11/1795949027-video-v-obci-pri-rimavskej-sobote-doslo-k-rozsiahlemu-poziaru-rodinneho-domu-skody-sa-pohybuju-v-desattisicoch.webp"
     }
   ]
 }

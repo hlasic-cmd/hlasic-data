@@ -1,34 +1,61 @@
 {
-  "generated_at": "2026-11-30T00:45:56.142103+00:00",
+  "generated_at": "2026-11-30T09:01:59.278551+00:00",
   "max_age_hours": 12,
-  "count": 3,
+  "count": 6,
   "items": [
     {
-      "title": "Tragická nehoda uzavrela cestu I/16 pri Košiciach, obchádzka vedie cez Hanisku",
-      "link": "https://korzar.sme.sk/kosice/c/tragicka-nehoda-uzavrela-cestu-i-16-pri-kosiciach-obchadzka-vedie-cez-hanisku?utm_source=rss&utm_medium=feed&utm_campaign=korzar-rss",
-      "time": "2026-11-29T20:48:41+00:00",
-      "cat": "nehoda",
-      "region": "kosicky",
-      "src": "korzar.sme.sk",
-      "image": "https://image.smedata.sk/image/w660-h440/01a2290f-71f2-7bee-96ed-c8f4ebd8316e.jpg"
-    },
-    {
-      "title": "Auto zišlo do poľa medzi Trsteným a Ždaňou",
-      "link": "https://www.kosicak.sk/clanky/15210/video-havaria-medzi-obcami-trstene-pri-hornade-a-zdana-auto-skoncilo-v-poli",
-      "time": "2026-11-29T15:01:00+00:00",
-      "cat": "nehoda",
-      "region": "kosicky",
-      "src": "kosicak.sk",
-      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/2026-11/1795964574-video-havaria-medzi-obcami-trstene-pri-hornade-a-zdana-auto-skoncilo-v-poli.webp"
-    },
-    {
-      "title": "Požiar v Banskej Bystrici zničil tri vozidlá v autodielni, škodám čelia aj ďalšie",
-      "link": "https://www.bystricak.sk/clanky/13972/nestastna-noc-v-banskej-bystrici-plamene-pohltili-vozidla-v-autodielni-zhoreli-tri-auta-dalsie-poskodilo-teplo",
-      "time": "2026-11-29T13:00:00+00:00",
+      "title": "Požiar vedenia v Žiari nad Hronom odpojil polovicu mesta",
+      "link": "https://www.bystricak.sk/clanky/13977/polovica-mesta-zrazu-zostala-v-tme-v-ziari-nad-hronom-horelo-vedenie-vysokeho-napatia-antal-prezradil-podrobnosti",
+      "time": "2026-11-30T08:30:00+00:00",
       "cat": "poziar",
       "region": "banskobystricky",
       "src": "bystricak.sk",
-      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-11/1795949692-nestastna-noc-v-banskej-bystrici-plamene-pohltili-vozidla-v-autodielni-zhoreli-tri-auta-dalsie-poskodilo-teplo.webp"
+      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-11/1796027087-polovica-mesta-zrazu-zostala-v-tme-v-ziari-nad-hronom-horelo-vedenie-vysokeho-napatia-antal-prezradil-podrobno.webp"
+    },
+    {
+      "title": "Hasiči v Žilinskom kraji zasahovali minulý týždeň 63-krát",
+      "link": "https://www.teraz.sk/regiony/hasici-v-zilinskom-kraji-zasahovali-mi/1011525-clanok.html",
+      "time": "2026-11-30T07:58:00+00:00",
+      "cat": "nehoda",
+      "region": "nitriansky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Obec pri Rajci varuje pred nebezpečnou cestou, kde došlo k vážnej nehode. Vyhnite sa jej celú zimu",
+      "link": "https://www.zilinak.sk/clanky/44332/v-rajeckej-doline-doslo-k-vaznej-nehode-obec-odkazuje-ludom-aby-sa-tejto-ceste-celu-zimu-vyhybali-je-nebezpecna",
+      "time": "2026-11-30T07:15:00+00:00",
+      "cat": "nehoda",
+      "region": "zilinsky",
+      "src": "zilinak.sk",
+      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-11/1796021997-v-rajeckej-doline-doslo-k-vaznej-nehode-obec-odkazuje-ludom-aby-sa-tejto-ceste-celu-zimu-vyhybali-je-nebezpecn.webp"
+    },
+    {
+      "title": "Pri Poľove zahynula chodkyňa, na priechode je zrazilo auto",
+      "link": "https://www.kosicak.sk/clanky/15212/smrtelna-nehoda-pri-kosickom-peresi-zenu-zrazilo-auto-na-priechode-pre-chodcov-mala-prechadzat-na-cervenu",
+      "time": "2026-11-30T07:14:00+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "kosicak.sk",
+      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/2026-11/1796023536-smrtelna-nehoda-pri-kosickom-peresi-zenu-zrazilo-auto-na-priechode-pre-chodcov-mala-prechadzat-na-cervenu.webp"
+    },
+    {
+      "title": "Na Orave vyletelo z cesty auto, hlavný ťah bol cez horský priechod ťažko prejazdný",
+      "link": "https://www.zilinak.sk/clanky/44328/mrazive-rano-na-orave-prinieslo-nehodu-horsky-priechod-bol-prejazdny-striedavo-auto-tam-vyletelo-z-cesty",
+      "time": "2026-11-30T05:37:00+00:00",
+      "cat": "nehoda",
+      "region": "zilinsky",
+      "src": "zilinak.sk",
+      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-11/1796027299-mrazive-rano-na-orave-prinieslo-nehodu-horsky-priechod-bol-prejazdny-striedavo-auto-tam-vyletelo-z-cesty.webp"
+    },
+    {
+      "title": "Dramatický zásah na Veľkom Choči: 14-ročného chlapca ratoval vrtuľník, čo sa stalo?",
+      "link": "https://www1.pluska.sk/krimi/dramaticky-zasah-na-velkom-choci-14-rocneho-chlapca-ratoval-vrtulnik-co-sa-stalo",
+      "time": "2026-11-30T00:00:00+00:00",
+      "cat": "zasah",
+      "region": "zilinsky",
+      "src": "www1.pluska.sk",
+      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/767/7670496d-4f73-4c2a-bb55-3d2e0631163f.webp"
     }
   ]
 }

@@ -1,25 +1,61 @@
 {
-  "generated_at": "2026-11-30T22:11:34.245523+00:00",
+  "generated_at": "2026-12-01T10:48:27.880639+00:00",
   "max_age_hours": 12,
-  "count": 2,
+  "count": 6,
   "items": [
     {
-      "title": "Kolačkov po ničivom požiari dostane stovku matracov a paplónov. Pomoc ministerstva vnútra presiahne 22-tisíc eur",
-      "link": "https://sita.sk/kolackov-po-nicivom-poziari-dostane-stovku-matracov-a-paplonov-pomoc-ministerstva-vnutra-presiahne-22-tisic-eur/",
-      "time": "2026-11-30T15:37:19+00:00",
+      "title": "Evakuácia 550 ľudí pre hroziaci zosuv. Obec Kolačkov žiada vládu o pomoc, bezpečné pozemky nemá",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2088975-evakuacia-550-ludi-pre-hroziaci-zosuv-obec-kolackov-ziada-vladu-o-pomoc-bezpecne-pozemky-nema?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-01T08:24:13+00:00",
       "cat": "poziar",
       "region": "presovsky",
-      "src": "sita.sk",
-      "image": "https://cdn.sita.sk/sites/32/2026/10/6acf712486a94956816402-688x387.jpg"
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/05/20/4x3-medium/kolackov-zosuv-osada_01.jpeg?v=T/w"
     },
     {
-      "title": "Nehoda kamióna na R4 pri Košiciach si vyžiadala aj zranených",
-      "link": "https://www.kosicak.sk/clanky/15227/foto-na-rychlostnej-ceste-pri-kosiciach-zasahovali-hasici-dovodom-bola-vazna-nehoda-vyziadala-si-aj-zranenych-ludi",
-      "time": "2026-11-30T11:52:00+00:00",
+      "title": "FOTO: Drevená chatka v Hlohovci sa v utorok ráno ocitla v plameňoch. Na mieste zasahujú hasiči z viacerých miest",
+      "link": "https://www.trnavak.sk/clanky/13161/foto-drevena-chatka-v-hlohovci-sa-v-utorok-rano-ocitla-v-plamenoch-na-mieste-zasahuju-hasici-z-viacerych-miest",
+      "time": "2026-12-01T08:17:00+00:00",
+      "cat": "poziar",
+      "region": "trnavsky",
+      "src": "trnavak.sk",
+      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796113080-foto-drevena-chatka-v-hlohovci-sa-v-utorok-rano-ocitla-v-plamenoch-na-mieste-zasahuju-hasici-z-viacerych-miest.webp"
+    },
+    {
+      "title": "Za Košicami smerom do Kostolian nad Hornádom sa čelne zrazili dve autá",
+      "link": "https://www.kosicak.sk/clanky/15235/za-kosicami-smerom-do-kostolian-nad-hornadom-sa-celne-zrazili-dve-auta",
+      "time": "2026-12-01T07:14:00+00:00",
       "cat": "nehoda",
       "region": "kosicky",
       "src": "kosicak.sk",
-      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/2026-11/1796050004-foto-na-rychlostnej-ceste-pri-kosiciach-zasahovali-hasici-dovodom-bola-vazna-nehoda-vyziadala-si-aj-zranenych.webp"
+      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/02_aktualne.webp"
+    },
+    {
+      "title": "Kolóny v Bratislave a okolí zdržia vodičov až 15 minút",
+      "link": "https://www.bratislavak.sk/clanky/16606/kolony-vas-v-bratislave-a-na-hlavnych-tahoch-zdrzia-aj-v-utorok-rano-kde-si-pockate-najdlhsie",
+      "time": "2026-12-01T06:44:00+00:00",
+      "cat": "nehoda",
+      "region": "bratislavsky",
+      "src": "bratislavak.sk",
+      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1796107498-kolony-vas-v-bratislave-a-na-hlavnych-tahoch-zdrzia-aj-v-utorok-rano-kde-si-pockate-najdlhsie.webp"
+    },
+    {
+      "title": "Tragická nehoda pri Martine: Zrážku s dodávkou neprežil 46-ročný cyklista",
+      "link": "https://www.aktuality.sk/clanok/1JBxsDG/tragicka-nehoda-pri-martine-zrazku-s-dodavkou-neprezil-46-rocny-cyklista/",
+      "time": "2026-12-01T06:27:46+00:00",
+      "cat": "nehoda",
+      "region": "zilinsky",
+      "src": "aktuality.sk",
+      "image": "https://img.aktuality.sk/foto/zrazku-s-dodavkou-nedaleko-martina-neprezil-46-rocny-cyklista/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/6fYktkqTURBXy82MjNmOWNiMWFlNjVjMjJlYzNiN2E3M2Y5MTAzMzAxYi5qcGVnkpUDAM0CeM0EsM0Co5UCzQfQAMLD?st=rZcEkh_o3YbGS1FtHGuq-s7460mKMGYhYzTvg48FXlM&ts=1796079600&e=0"
+    },
+    {
+      "title": "Vážna nehoda na Kysuciach: Vodiči hlásia veľké držanie",
+      "link": "https://www1.pluska.sk/krimi/vazna-nehoda-na-kysuciach-vodici-hlasia-velke-drzanie",
+      "time": "2026-12-01T00:00:00+00:00",
+      "cat": "nehoda",
+      "region": "zilinsky",
+      "src": "www1.pluska.sk",
+      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/f1f/f1fab19a-a0e6-4574-9f1f-f3825cf3acfd.webp"
     }
   ]
 }

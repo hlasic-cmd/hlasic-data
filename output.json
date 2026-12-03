@@ -1,88 +1,97 @@
 {
-  "generated_at": "2026-12-02T08:17:29.319619+00:00",
+  "generated_at": "2026-12-03T10:17:35.466323+00:00",
   "max_age_hours": 12,
-  "count": 9,
+  "count": 10,
   "items": [
     {
-      "title": "Železničnú dopravu pri Piešťanoch v noci skomplikovala vážna nehoda, vlak mal zraziť osobu v koľajisku",
-      "link": "https://www.trnavak.sk/clanky/13173/zeleznicnu-dopravu-pri-piestanoch-v-noci-skomplikovala-vazna-nehoda-vlak-mal-zrazit-osobu-v-kolajisku",
-      "time": "2026-12-02T08:00:00+00:00",
-      "cat": "nehoda",
-      "region": "trnavsky",
-      "src": "trnavak.sk",
-      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796198515-zeleznicnu-dopravu-pri-piestanoch-v-noci-skomplikovala-vazna-nehoda-vlak-mal-zrazit-osobu-v-kolajisku.webp"
-    },
-    {
-      "title": "HORIACI KAMIÓN: Hasiči zasahujú pri požiari návesu v Trnave",
-      "link": "https://www.teraz.sk/regiony/horiaci-kamion-hasici-zasahuju-pri-p/1012123-clanok.html",
-      "time": "2026-12-02T07:44:00+00:00",
+      "title": "FOTO: Dom v obci pri Galante v noci pohltili plamene, škody sa odhadujú na státisíce",
+      "link": "https://www.trnavak.sk/clanky/13196/foto-dom-v-obci-pri-galante-v-noci-pohltili-plamene-skody-sa-odhaduju-na-statisice",
+      "time": "2026-12-03T10:00:00+00:00",
       "cat": "poziar",
       "region": "trnavsky",
-      "src": "teraz.sk",
-      "image": null
+      "src": "trnavak.sk",
+      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796289322-foto-dom-v-obci-pri-galante-v-noci-pohltili-plamene-skody-sa-odhaduju-na-statisice.webp"
     },
     {
-      "title": "Pred Prievidzou smerom z Handlovej sa zrazili dve autá",
-      "link": "https://www.trencinak.sk/clanky/14737/vodici-davajte-si-pozor-na-nehodu-pred-prievidzou-smerom-z-handlovej-v-useku-treba-zvysit-opatrnost",
-      "time": "2026-12-02T07:40:00+00:00",
-      "cat": "nehoda",
-      "region": "trenciansky",
-      "src": "trencinak.sk",
-      "image": "https://www.trencinak.sk/assets/images/tn/articles/img-1/02_aktualne.webp"
-    },
-    {
-      "title": "TEPLO SA OBLEČTE: Na Slovensku platí výstraha pred nízkymi teplotami",
-      "link": "https://www.teraz.sk/slovensko/vystraha-na-slovensku-mozu-teploty-k/1012120-clanok.html",
-      "time": "2026-12-02T07:31:00+00:00",
-      "cat": "burka",
-      "region": "zilinsky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Nehoda na výjazde z Levíc obmedzila premávku, vodiči si nejaký čas počkajú v kolónach",
-      "link": "https://www.nitrak.sk/clanky/12740/nehoda-na-vyjazde-z-levic-obmedzila-premavku-vodici-si-nejaky-cas-pockaju-v-kolonach",
-      "time": "2026-12-02T07:17:00+00:00",
-      "cat": "nehoda",
-      "region": "nitriansky",
-      "src": "nitrak.sk",
-      "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/02_aktualne.webp"
-    },
-    {
-      "title": "Požiar kamióna v Trnave: Plamene zachvátili náves s bagrom",
-      "link": "https://www.pravda.sk/spravy/domace/clanok/2089729-poziar-kamiona-v-trnave-plamene-zachvatili-naves-s-bagrom?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-02T07:05:14+00:00",
+      "title": "Rozsiahly požiar pri Galante: Hasiči museli chrániť aj okolité stavby. Škoda je obrovská",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2090603-rodinny-dom-vo-farnej-zachvatil-poziar-hasici-museli-rozoberat-strechu-skody-su-vysoke?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-03T09:20:23+00:00",
       "cat": "poziar",
       "region": "trnavsky",
       "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/11/28/2569031/4x3-medium/poziar-hasici.jpg?v=T/w"
+      "image": "https://prvd.sk/cdn/2026/12/03/2571063/4x3-medium/poziar-dom-farna.jpg?v=T/w"
     },
     {
-      "title": "Bratislavu a okolie ráno potrápia kolóny, zdržanie do 15 minút",
-      "link": "https://www.bratislavak.sk/clanky/16636/doprava-v-bratislave-a-okoli-v-stredu-rano-viazne-mozu-za-to-viacere-kolony-a-nehody",
-      "time": "2026-12-02T06:20:00+00:00",
+      "title": "V Bratislave horelo smetiarske auto, pri požiari sa nikto nezranil",
+      "link": "https://www.teraz.sk/regiony/v-bratislave-horelo-smetiarske-auto-pri/1012474-clanok.html",
+      "time": "2026-12-03T09:11:00+00:00",
+      "cat": "poziar",
+      "region": "bratislavsky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Vanessa chodí na záchod už v škole, doma žiaden nemá. Stovky detí sa každý deň vracajú cez most do stredoveku",
+      "link": "https://dennikn.sk/5724781/vanessa-chodi-na-zachod-uz-v-skole-doma-ziaden-nema-stovky-deti-sa-kazdy-den-vracaju-cez-most-do-stredoveku/",
+      "time": "2026-12-03T08:20:36+00:00",
+      "cat": "poziar",
+      "region": "nitriansky",
+      "src": "dennikn.sk",
+      "image": "https://img.dennikn.sk/wp-static/2026/12/bianca-a-sandra.jpg?w=450&amp;h=300&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;s=99f07a5bf620097466414fd1e27906a4"
+    },
+    {
+      "title": "Dve nehody v Nitre a Nových Zámkoch komplikujú rannú premávku",
+      "link": "https://www.nitrak.sk/clanky/12751/dve-ranne-nehody-v-nitrianskom-kraji-v-nitre-aj-novych-zamkoch-sa-na-krizovatkach-zrazili-auta",
+      "time": "2026-12-03T07:22:00+00:00",
+      "cat": "nehoda",
+      "region": "nitriansky",
+      "src": "nitrak.sk",
+      "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/2026-12/1796282568-dve-ranne-nehody-v-nitrianskom-kraji-v-nitre-aj-novych-zamkoch-sa-na-krizovatkach-zrazili-auta.webp"
+    },
+    {
+      "title": "Nehoda dvoch áut blokuje premávku v Prešove",
+      "link": "https://www.presovak.sk/clanky/16561/v-presove-blokuje-plynulu-premavku-dopravna-nehoda-dvoch-aut-pozor-si-dajte-aj-na-pokazeny-autobus-a-rozsiahle-kolony",
+      "time": "2026-12-03T07:09:00+00:00",
+      "cat": "nehoda",
+      "region": "presovsky",
+      "src": "presovak.sk",
+      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/2026-12/1796281793-v-presove-blokuje-plynulu-premavku-dopravna-nehoda-dvoch-aut-pozor-si-dajte-aj-na-pokazeny-autobus-a-rozsiahle.webp"
+    },
+    {
+      "title": "Ranné komplikácie na cestách: V obci pri Trnave došlo k hromadnej dopravnej nehode, autá sa zrazili aj na R1",
+      "link": "https://www.trnavak.sk/clanky/13188/ranne-komplikacie-na-cestach-v-obci-pri-trnave-doslo-k-hromadnej-dopravnej-nehode-auta-sa-zrazili-aj-na-r1",
+      "time": "2026-12-03T07:04:00+00:00",
+      "cat": "nehoda",
+      "region": "trnavsky",
+      "src": "trnavak.sk",
+      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796285205-ranne-komplikacie-na-cestach-v-obci-pri-trnave-doslo-k-hromadnej-dopravnej-nehode-auta-sa-zrazili-aj-na-r1.webp"
+    },
+    {
+      "title": "Bratislavu a okolie trápia nehody, kolóny na D2 aj D4",
+      "link": "https://www.bratislavak.sk/clanky/16662/bratislavu-a-okolie-trapia-viacere-nehody-kolony-sa-tvoria-na-d2-aj-d4-vo-vrakuni-doslo-k-hromadnej-nehode",
+      "time": "2026-12-03T06:24:00+00:00",
       "cat": "nehoda",
       "region": "bratislavsky",
       "src": "bratislavak.sk",
-      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1796192182-doprava-v-bratislave-a-okoli-v-stredu-rano-viazne-mozu-za-to-viacere-kolony-a-nehody.webp"
+      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1796279085-bratislavu-a-okolie-trapia-viacere-nehody-kolony-sa-tvoria-na-d2-aj-d4-vo-vrakuni-doslo-k-hromadnej-nehode.webp"
     },
     {
-      "title": "Dráma v Trnave: Kamión s naloženým bagrom zachvátili plamene",
-      "link": "https://www1.pluska.sk/krimi/drama-v-trnave-kamion-s-nalozenym-bagrom-zachvatili-plamene",
-      "time": "2026-12-02T00:00:00+00:00",
+      "title": "Požiar rodinného domu vo Veľkých Úľanoch: Škoda viac ako 200-tisíc eur",
+      "link": "https://www1.pluska.sk/krimi/poziar-rodinneho-domu-pri-leviciach-skoda-viac-ako-100-tisic-eur",
+      "time": "2026-12-03T00:00:00+00:00",
       "cat": "poziar",
       "region": "trnavsky",
       "src": "www1.pluska.sk",
-      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/b29/b2956acb-661f-49a9-b220-d7739bd65998.webp"
+      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/626/62697558-da4b-47c7-9334-23b1dc463dc6.webp"
     },
     {
-      "title": "Je nám do plaču, vravia v Kolačkove o požiari, pri ktorom zomreli tri deti. Hrdinom noci je policajt, zabránil ešte väčšej tragédii",
-      "link": "https://dennikn.sk/5727698/je-nam-do-placu-vravia-v-kolackove-o-poziari-pri-ktorom-zomreli-tri-deti-hrdinom-noci-je-policajt-zabranil-este-vacsej-tragedii/",
-      "time": "2026-12-01T21:08:43+00:00",
-      "cat": "poziar",
-      "region": "presovsky",
-      "src": "dennikn.sk",
-      "image": "https://img.dennikn.sk/wp-static/2026/12/LAZ2645.jpg?w=450&amp;h=300&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;s=fae65c672623b88a6a953081f26d70e5"
+      "title": "Tragédia pri Trebišove: Vodička zrazila na priechode chodkyňu, tá zomrela",
+      "link": "https://www1.pluska.sk/krimi/tragedia-pri-trebisove-vodicka-zrazila-na-priechode-chodkynu-ta-zomrela",
+      "time": "2026-12-03T00:00:00+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "www1.pluska.sk",
+      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/c8e/c8ebf951-8935-4a65-89d8-a0a7f0d121da.webp"
     }
   ]
 }

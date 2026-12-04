@@ -1,34 +1,43 @@
 {
-  "generated_at": "2026-12-04T15:52:01.218145+00:00",
+  "generated_at": "2026-12-04T22:46:21.750748+00:00",
   "max_age_hours": 12,
-  "count": 7,
+  "count": 5,
   "items": [
     {
-      "title": "Na Železníkoch zrazilo auto chodca na priechode, vytvorili sa kolóny",
-      "link": "https://www.kosicak.sk/clanky/15308/na-zeleznikoch-zrazilo-auto-chodca-na-priechode-vytvorili-sa-kolony",
-      "time": "2026-12-04T13:58:00+00:00",
-      "cat": "nehoda",
-      "region": "kosicky",
-      "src": "kosicak.sk",
-      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/01_aktualne.webp"
-    },
-    {
-      "title": "V Brezanoch zľadovatený terén skomplikoval záchranu",
-      "link": "https://www.trencinak.sk/clanky/14771/foto-zladovateny-teren-komplikoval-zachranu-v-brezanoch-na-pomoc-zranenej-osobe-privolali-aj-vrtulnik",
-      "time": "2026-12-04T12:10:00+00:00",
-      "cat": "zasah",
-      "region": "trenciansky",
-      "src": "trencinak.sk",
-      "image": "https://www.trencinak.sk/assets/images/tn/articles/img-1/2026-12/1796383255-foto-zladovateny-teren-komplikoval-zachranu-v-brezanoch-na-pomoc-zranenej-osobe-privolali-aj-vrtulnik.webp"
-    },
-    {
-      "title": "Reťazová nehoda štyroch áut v Trenčíne blokuje pruh",
-      "link": "https://www.trencinak.sk/clanky/14772/vodici-pozor-v-centre-trencina-sa-aktualne-stala-retazova-nehoda-na-semaforoch-pri-gymnaziu-pocitajte-so-zdrzanim",
-      "time": "2026-12-04T11:23:00+00:00",
+      "title": "Pozor, vodiči! Na ceste I/54 pri hraniciach s Českom zasahuje polícia, dopravu obmedzila nehoda",
+      "link": "https://www.trencinak.sk/clanky/14779/vazna-dopravna-nehoda-na-povazi-doprava-do-ceska-je-obmedzena-na-mieste-zasahuje-policia",
+      "time": "2026-12-04T18:13:00+00:00",
       "cat": "nehoda",
       "region": "trenciansky",
       "src": "trencinak.sk",
-      "image": "https://www.trencinak.sk/assets/images/tn/articles/img-1/2026-12/1796383397-vodici-pozor-v-centre-trencina-sa-aktualne-stala-retazova-nehoda-na-semaforoch-pri-gymnaziu-pocitajte-so-zdrza.webp"
+      "image": "https://www.trencinak.sk/assets/images/tn/articles/img-1/2026-12/1796408064-vazna-dopravna-nehoda-na-povazi-doprava-do-ceska-je-obmedzena-na-mieste-zasahuje-policia.webp"
+    },
+    {
+      "title": "TRAGÉDIA PRI GALANTE: Pri požiari domu zahynula 85-ročná žena",
+      "link": "https://www.teraz.sk/regiony/policia-v-rodinnom-dome-v-trsticiach-h/1012964-clanok.html",
+      "time": "2026-12-04T18:09:00+00:00",
+      "cat": "poziar",
+      "region": "trnavsky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Pozor! Nehoda na ceste I/62 pri Senci",
+      "link": "https://www.bratislavak.sk/clanky/16702/aktualne-z-dopravy-nedaleko-senca-doslo-k-dopravnej-nehode",
+      "time": "2026-12-04T17:28:00+00:00",
+      "cat": "nehoda",
+      "region": "bratislavsky",
+      "src": "bratislavak.sk",
+      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/01_aktualne.webp"
+    },
+    {
+      "title": "Pozor na cestách! Dopravu pri Bardejove skomplikovala nehoda, premávku riadi polícia",
+      "link": "https://www.presovak.sk/clanky/16594/pozor-na-cestach-dopravu-pri-bardejove-skomplikovala-nehoda-premavku-riadi-policia",
+      "time": "2026-12-04T16:27:00+00:00",
+      "cat": "nehoda",
+      "region": "presovsky",
+      "src": "presovak.sk",
+      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/01_aktualne.webp"
     },
     {
       "title": "Hrozivé detaily tragickej nehody v Poprade",
@@ -38,33 +47,6 @@
       "region": "presovsky",
       "src": "presovak.sk",
       "image": "https://www.presovak.sk/assets/images/po/articles/img-1/2026-12/1796383184-hrozive-detaily-tragedie-v-poprade-pri-ktorej-prisla-o-zivot-mlada-petra-vodic-tvrdi-ze-si-okolnosti-nepamata.webp"
-    },
-    {
-      "title": "Dopravu v Trnavskom kraji skomplikovali nehody i poľadovica, skrížený kamión zablokoval jednu z ciest",
-      "link": "https://www.trnavak.sk/clanky/13211/dopravu-v-trnavskom-kraji-skomplikovali-nehody-i-poladovica-skrizeny-kamion-zablokoval-jednu-z-ciest",
-      "time": "2026-12-04T11:16:00+00:00",
-      "cat": "nehoda",
-      "region": "trnavsky",
-      "src": "trnavak.sk",
-      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/01_aktualne.webp"
-    },
-    {
-      "title": "Polícia hľadá svedkov nehody dvoch chodkýň vo Zvolene",
-      "link": "https://www.bystricak.sk/clanky/14054/policia-hlada-svedkov-nehody-vo-zvolene-auto-zrazilo-dve-chodkyne-pri-zvolenskom-zamku",
-      "time": "2026-12-04T09:50:00+00:00",
-      "cat": "nehoda",
-      "region": "banskobystricky",
-      "src": "bystricak.sk",
-      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-12/1796371626-policia-hlada-svedkov-nehody-vo-zvolene-auto-zrazilo-dve-chodkyne-pri-zvolenskom-zamku.webp"
-    },
-    {
-      "title": "Polícia hľadá svedkov nehody vo Zvolene. Auto zrazilo dve chodkyne",
-      "link": "https://www.pravda.sk/spravy/domace/clanok/2091289-policia-hlada-svedkov-nehody-vo-zvolene-auto-zrazilo-dve-chodkyne?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-04T08:08:12+00:00",
-      "cat": "nehoda",
-      "region": "banskobystricky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/04/2571829/4x3-medium/cesta-nehoda-zvolen-noc-policia.jpg?v=sJM"
     }
   ]
 }

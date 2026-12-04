@@ -1,43 +1,70 @@
 {
-  "generated_at": "2026-12-04T07:09:43.201083+00:00",
+  "generated_at": "2026-12-04T15:52:01.218145+00:00",
   "max_age_hours": 12,
-  "count": 4,
+  "count": 7,
   "items": [
     {
-      "title": "Poľadovica a hmla komplikujú dopravu pri Bratislave",
-      "link": "https://www.bratislavak.sk/clanky/16691/bratislavu-zasiahla-vlna-nehod-elektricka-vrazila-do-auta-poladovica-a-husta-hmla-komplikuju-dopravu-a-tvoria-kolony",
-      "time": "2026-12-04T06:26:00+00:00",
+      "title": "Na Železníkoch zrazilo auto chodca na priechode, vytvorili sa kolóny",
+      "link": "https://www.kosicak.sk/clanky/15308/na-zeleznikoch-zrazilo-auto-chodca-na-priechode-vytvorili-sa-kolony",
+      "time": "2026-12-04T13:58:00+00:00",
       "cat": "nehoda",
-      "region": "bratislavsky",
-      "src": "bratislavak.sk",
-      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1796367347-bratislavu-zasiahla-vlna-nehod-elektricka-vrazila-do-auta-poladovica-a-husta-hmla-komplikuju-dopravu-a-tvoria.webp"
+      "region": "kosicky",
+      "src": "kosicak.sk",
+      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/01_aktualne.webp"
     },
     {
-      "title": "Pri požiari nakladača v Martine vznikla škoda za 100.000 eur",
-      "link": "https://www.teraz.sk/regiony/pri-poziari-nakladaca-v-martine-vznikl/1012726-clanok.html",
-      "time": "2026-12-04T06:17:00+00:00",
-      "cat": "poziar",
-      "region": "zilinsky",
-      "src": "teraz.sk",
-      "image": null
+      "title": "V Brezanoch zľadovatený terén skomplikoval záchranu",
+      "link": "https://www.trencinak.sk/clanky/14771/foto-zladovateny-teren-komplikoval-zachranu-v-brezanoch-na-pomoc-zranenej-osobe-privolali-aj-vrtulnik",
+      "time": "2026-12-04T12:10:00+00:00",
+      "cat": "zasah",
+      "region": "trenciansky",
+      "src": "trencinak.sk",
+      "image": "https://www.trencinak.sk/assets/images/tn/articles/img-1/2026-12/1796383255-foto-zladovateny-teren-komplikoval-zachranu-v-brezanoch-na-pomoc-zranenej-osobe-privolali-aj-vrtulnik.webp"
     },
     {
-      "title": "Holiny v Nízkych Tatrách rozpútali vášne. My sme les viní ťažbu, ľudia pripomínajú víchrice, požiar aj výsadbu",
-      "link": "https://www.zilinak.sk/clanky/44380/foto-ochranari-ukazali-hole-svahy-nizkych-tatier-a-tvrdia-ze-to-nie-je-to-dielo-lykozruta-ani-vetra-ludia-pochybuju",
-      "time": "2026-12-04T06:00:00+00:00",
-      "cat": "burka",
-      "region": "zilinsky",
-      "src": "zilinak.sk",
-      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-12/1796126799-foto-ochranari-ukazali-hole-svahy-nizkych-tatier-a-tvrdia-ze-to-nie-je-to-dielo-lykozruta-ani-vetra-ludia-poch.webp"
-    },
-    {
-      "title": "Obrovský žiaľ v Sučanoch, o život prišiel iba 17-ročný Filip: Smúti rodina aj škola",
-      "link": "https://www1.pluska.sk/krimi/obrovsky-zial-v-sucanoch-o-zivot-prisiel-iba-17-rocny-filip-smuti-rodina-aj-skola",
-      "time": "2026-12-04T00:00:00+00:00",
+      "title": "Reťazová nehoda štyroch áut v Trenčíne blokuje pruh",
+      "link": "https://www.trencinak.sk/clanky/14772/vodici-pozor-v-centre-trencina-sa-aktualne-stala-retazova-nehoda-na-semaforoch-pri-gymnaziu-pocitajte-so-zdrzanim",
+      "time": "2026-12-04T11:23:00+00:00",
       "cat": "nehoda",
-      "region": "bratislavsky",
-      "src": "www1.pluska.sk",
-      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/767/76742f53-9a1f-4436-95aa-8f13e52180c8.webp"
+      "region": "trenciansky",
+      "src": "trencinak.sk",
+      "image": "https://www.trencinak.sk/assets/images/tn/articles/img-1/2026-12/1796383397-vodici-pozor-v-centre-trencina-sa-aktualne-stala-retazova-nehoda-na-semaforoch-pri-gymnaziu-pocitajte-so-zdrza.webp"
+    },
+    {
+      "title": "Hrozivé detaily tragickej nehody v Poprade",
+      "link": "https://www.presovak.sk/clanky/16591/hrozive-detaily-tragedie-v-poprade-pri-ktorej-prisla-o-zivot-mlada-petra-vodic-tvrdi-ze-si-okolnosti-nepamata",
+      "time": "2026-12-04T11:20:00+00:00",
+      "cat": "nehoda",
+      "region": "presovsky",
+      "src": "presovak.sk",
+      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/2026-12/1796383184-hrozive-detaily-tragedie-v-poprade-pri-ktorej-prisla-o-zivot-mlada-petra-vodic-tvrdi-ze-si-okolnosti-nepamata.webp"
+    },
+    {
+      "title": "Dopravu v Trnavskom kraji skomplikovali nehody i poľadovica, skrížený kamión zablokoval jednu z ciest",
+      "link": "https://www.trnavak.sk/clanky/13211/dopravu-v-trnavskom-kraji-skomplikovali-nehody-i-poladovica-skrizeny-kamion-zablokoval-jednu-z-ciest",
+      "time": "2026-12-04T11:16:00+00:00",
+      "cat": "nehoda",
+      "region": "trnavsky",
+      "src": "trnavak.sk",
+      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/01_aktualne.webp"
+    },
+    {
+      "title": "Polícia hľadá svedkov nehody dvoch chodkýň vo Zvolene",
+      "link": "https://www.bystricak.sk/clanky/14054/policia-hlada-svedkov-nehody-vo-zvolene-auto-zrazilo-dve-chodkyne-pri-zvolenskom-zamku",
+      "time": "2026-12-04T09:50:00+00:00",
+      "cat": "nehoda",
+      "region": "banskobystricky",
+      "src": "bystricak.sk",
+      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-12/1796371626-policia-hlada-svedkov-nehody-vo-zvolene-auto-zrazilo-dve-chodkyne-pri-zvolenskom-zamku.webp"
+    },
+    {
+      "title": "Polícia hľadá svedkov nehody vo Zvolene. Auto zrazilo dve chodkyne",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2091289-policia-hlada-svedkov-nehody-vo-zvolene-auto-zrazilo-dve-chodkyne?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-04T08:08:12+00:00",
+      "cat": "nehoda",
+      "region": "banskobystricky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/04/2571829/4x3-medium/cesta-nehoda-zvolen-noc-policia.jpg?v=sJM"
     }
   ]
 }

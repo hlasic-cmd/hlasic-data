@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-05T12:40:53.710327+00:00",
+  "generated_at": "2026-12-05T20:52:58.432529+00:00",
   "max_age_hours": 12,
-  "count": 3,
+  "count": 4,
   "items": [
+    {
+      "title": "Polícia pátra po 49-ročnom Martinovi Kochovi zo Senice",
+      "link": "https://www.trnavak.sk/clanky/13226/nevideli-ste-49-rocneho-martina-zo-senice-od-piatku-je-nezvestny-hlada-ho-policia",
+      "time": "2026-12-05T14:15:00+00:00",
+      "cat": "patranie",
+      "region": "trnavsky",
+      "src": "trnavak.sk",
+      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796478525-nevideli-ste-49rocneho-martina-zo-senice-od-piatku-je-nezvestny-hlada-ho-policia.webp"
+    },
+    {
+      "title": "Polícia pátra po Ivete Šarközyovej a Ivane Daňovej",
+      "link": "https://www.nitrak.sk/clanky/12776/policia-spustila-patranie-po-dvoch-zenach-hlada-ivetu-z-nitry-a-ivanu-z-topolcian-nevideli-ste-ich",
+      "time": "2026-12-05T13:39:00+00:00",
+      "cat": "patranie",
+      "region": "nitriansky",
+      "src": "nitrak.sk",
+      "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/2026-12/1796477790-policia-spustila-patranie-po-dvoch-zenach-hlada-ivetu-z-nitry-a-ivanu-z-topolcian-nevideli-ste-ich.webp"
+    },
     {
       "title": "V Dolnom Dubovom hasiči už hodiny likvidujú požiar domu",
       "link": "https://www.trnavak.sk/clanky/13225/foto-v-obci-nedaleko-trnavy-zacal-skoro-rano-horiet-dom-hasici-s-poziarom-bojuju-uz-cele-hodiny",
@@ -20,15 +38,6 @@
       "region": "nitriansky",
       "src": "nitrak.sk",
       "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/2026-12/1796468101-auto-pri-obci-v-okrese-topolcany-dostalo-smyk-pri-naraze-sa-zranili-dve-osoby-boli-prevezene-do-nemocnice.webp"
-    },
-    {
-      "title": "Prešovčania, ak smerujete na sobotňajší nákup, rátajte so zdržaním. Na križovatke pri Lidli sa zrazili dve autá",
-      "link": "https://www.presovak.sk/clanky/16595/presovcania-ak-smerujete-na-sobotnajsi-nakup-ratajte-so-zdrzanim-na-krizovatke-pri-lidli-sa-zrazili-dve-auta",
-      "time": "2026-12-05T07:09:00+00:00",
-      "cat": "nehoda",
-      "region": "presovsky",
-      "src": "presovak.sk",
-      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/01_aktualne.webp"
     }
   ]
 }

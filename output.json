@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T22:46:21.750748+00:00",
+  "generated_at": "2026-12-05T03:51:14.998085+00:00",
   "max_age_hours": 12,
-  "count": 5,
+  "count": 3,
   "items": [
     {
       "title": "Pozor, vodiči! Na ceste I/54 pri hraniciach s Českom zasahuje polícia, dopravu obmedzila nehoda",
@@ -22,15 +22,6 @@
       "image": null
     },
     {
-      "title": "Pozor! Nehoda na ceste I/62 pri Senci",
-      "link": "https://www.bratislavak.sk/clanky/16702/aktualne-z-dopravy-nedaleko-senca-doslo-k-dopravnej-nehode",
-      "time": "2026-12-04T17:28:00+00:00",
-      "cat": "nehoda",
-      "region": "bratislavsky",
-      "src": "bratislavak.sk",
-      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/01_aktualne.webp"
-    },
-    {
       "title": "Pozor na cestách! Dopravu pri Bardejove skomplikovala nehoda, premávku riadi polícia",
       "link": "https://www.presovak.sk/clanky/16594/pozor-na-cestach-dopravu-pri-bardejove-skomplikovala-nehoda-premavku-riadi-policia",
       "time": "2026-12-04T16:27:00+00:00",
@@ -38,15 +29,6 @@
       "region": "presovsky",
       "src": "presovak.sk",
       "image": "https://www.presovak.sk/assets/images/po/articles/img-1/01_aktualne.webp"
-    },
-    {
-      "title": "Hrozivé detaily tragickej nehody v Poprade",
-      "link": "https://www.presovak.sk/clanky/16591/hrozive-detaily-tragedie-v-poprade-pri-ktorej-prisla-o-zivot-mlada-petra-vodic-tvrdi-ze-si-okolnosti-nepamata",
-      "time": "2026-12-04T11:20:00+00:00",
-      "cat": "nehoda",
-      "region": "presovsky",
-      "src": "presovak.sk",
-      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/2026-12/1796383184-hrozive-detaily-tragedie-v-poprade-pri-ktorej-prisla-o-zivot-mlada-petra-vodic-tvrdi-ze-si-okolnosti-nepamata.webp"
     }
   ]
 }

@@ -1,16 +1,34 @@
 {
-  "generated_at": "2026-12-06T01:55:55.473594+00:00",
+  "generated_at": "2026-12-06T09:34:52.012878+00:00",
   "max_age_hours": 12,
-  "count": 1,
+  "count": 3,
   "items": [
     {
-      "title": "Polícia pátra po 49-ročnom Martinovi Kochovi zo Senice",
-      "link": "https://www.trnavak.sk/clanky/13226/nevideli-ste-49-rocneho-martina-zo-senice-od-piatku-je-nezvestny-hlada-ho-policia",
-      "time": "2026-12-05T14:15:00+00:00",
-      "cat": "patranie",
+      "title": "Polícia pátra po mužovi, ktorý vyčíňal v Bratislave. Poškodil viacero áut a založil požiar",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2092349-policia-patra-po-muzovi-ktory-vycinal-v-bratislave-poskodil-viacero-aut-a-zalozil-poziar?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-06T09:20:32+00:00",
+      "cat": "poziar",
+      "region": "bratislavsky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2022/01/31/4x3-medium/policia-pomahat-a-chranit-policajne-auto.jpg?v=06k"
+    },
+    {
+      "title": "Požiar v Novom Živote zasiahol sklad pri domoch",
+      "link": "https://www.trnavak.sk/clanky/13227/foto-hasici-pocas-noci-zasahovali-v-obci-nedaleko-dunajskej-stredy-poziar-sa-rozsiril-na-rodinny-dom",
+      "time": "2026-12-06T09:00:00+00:00",
+      "cat": "poziar",
       "region": "trnavsky",
       "src": "trnavak.sk",
-      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796478525-nevideli-ste-49rocneho-martina-zo-senice-od-piatku-je-nezvestny-hlada-ho-policia.webp"
+      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796545528-foto-hasici-pocas-noci-zasahovali-v-obci-nedaleko-dunajskej-stredy-poziar-sa-rozsiril-na-rodinny-dom.webp"
+    },
+    {
+      "title": "V Rožňave došlo k požiaru chaty, na miesto bolo vyslaných viacero hasičov",
+      "link": "https://www.kosicak.sk/clanky/15314/plamene-pohltili-chatu-v-roznave-pomocnu-ruku-podalo-viacero-hasicov",
+      "time": "2026-12-06T09:00:00+00:00",
+      "cat": "poziar",
+      "region": "kosicky",
+      "src": "kosicak.sk",
+      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/2026-12/1796546266-plamene-pohltili-chatu-v-roznave-pomocnu-ruku-podalo-viacero-hasicov.webp"
     }
   ]
 }

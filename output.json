@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T20:52:58.432529+00:00",
+  "generated_at": "2026-12-06T01:55:55.473594+00:00",
   "max_age_hours": 12,
-  "count": 4,
+  "count": 1,
   "items": [
     {
       "title": "Polícia pátra po 49-ročnom Martinovi Kochovi zo Senice",
@@ -11,33 +11,6 @@
       "region": "trnavsky",
       "src": "trnavak.sk",
       "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796478525-nevideli-ste-49rocneho-martina-zo-senice-od-piatku-je-nezvestny-hlada-ho-policia.webp"
-    },
-    {
-      "title": "Polícia pátra po Ivete Šarközyovej a Ivane Daňovej",
-      "link": "https://www.nitrak.sk/clanky/12776/policia-spustila-patranie-po-dvoch-zenach-hlada-ivetu-z-nitry-a-ivanu-z-topolcian-nevideli-ste-ich",
-      "time": "2026-12-05T13:39:00+00:00",
-      "cat": "patranie",
-      "region": "nitriansky",
-      "src": "nitrak.sk",
-      "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/2026-12/1796477790-policia-spustila-patranie-po-dvoch-zenach-hlada-ivetu-z-nitry-a-ivanu-z-topolcian-nevideli-ste-ich.webp"
-    },
-    {
-      "title": "V Dolnom Dubovom hasiči už hodiny likvidujú požiar domu",
-      "link": "https://www.trnavak.sk/clanky/13225/foto-v-obci-nedaleko-trnavy-zacal-skoro-rano-horiet-dom-hasici-s-poziarom-bojuju-uz-cele-hodiny",
-      "time": "2026-12-05T11:53:00+00:00",
-      "cat": "poziar",
-      "region": "trnavsky",
-      "src": "trnavak.sk",
-      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796471674-foto-v-obci-nedaleko-trnavy-zacal-skoro-rano-horiet-dom-hasici-s-poziarom-bojuju-uz-cele-hodiny.webp"
-    },
-    {
-      "title": "Pri Urminci sa auto dostalo do šmyku, zranili sa dve osoby",
-      "link": "https://www.nitrak.sk/clanky/12775/auto-pri-obci-v-okrese-topolcany-dostalo-smyk-pri-naraze-sa-zranili-dve-osoby-boli-prevezene-do-nemocnice",
-      "time": "2026-12-05T10:54:00+00:00",
-      "cat": "nehoda",
-      "region": "nitriansky",
-      "src": "nitrak.sk",
-      "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/2026-12/1796468101-auto-pri-obci-v-okrese-topolcany-dostalo-smyk-pri-naraze-sa-zranili-dve-osoby-boli-prevezene-do-nemocnice.webp"
     }
   ]
 }

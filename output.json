@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-06T09:34:52.012878+00:00",
+  "generated_at": "2026-12-06T18:09:16.097171+00:00",
   "max_age_hours": 12,
-  "count": 3,
+  "count": 4,
   "items": [
+    {
+      "title": "POZOR PRI KÚRENÍ: Aj malá chyba môže spôsobiť požiar",
+      "link": "https://www.teraz.sk/slovensko/pozor-pri-kureni-aj-mala-chyba-moz/1013228-clanok.html",
+      "time": "2026-12-06T12:56:00+00:00",
+      "cat": "poziar",
+      "region": null,
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "V bratislavskom Zimnom prístave uniká ropná látka",
+      "link": "https://www.bratislavak.sk/clanky/16708/na-bratislavskom-zimnom-pristave-unika-ropna-latka-hasici-ju-likviduju-a-hladaju-jej-povod",
+      "time": "2026-12-06T11:00:00+00:00",
+      "cat": "nehoda",
+      "region": "bratislavsky",
+      "src": "bratislavak.sk",
+      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1796549473-na-bratislavskom-zimnom-pristave-unika-ropna-latka-hasici-ju-likviduju-a-hladaju-jej-povod.webp"
+    },
     {
       "title": "Polícia pátra po mužovi, ktorý vyčíňal v Bratislave. Poškodil viacero áut a založil požiar",
       "link": "https://www.pravda.sk/spravy/domace/clanok/2092349-policia-patra-po-muzovi-ktory-vycinal-v-bratislave-poskodil-viacero-aut-a-zalozil-poziar?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
@@ -20,15 +38,6 @@
       "region": "trnavsky",
       "src": "trnavak.sk",
       "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796545528-foto-hasici-pocas-noci-zasahovali-v-obci-nedaleko-dunajskej-stredy-poziar-sa-rozsiril-na-rodinny-dom.webp"
-    },
-    {
-      "title": "V Rožňave došlo k požiaru chaty, na miesto bolo vyslaných viacero hasičov",
-      "link": "https://www.kosicak.sk/clanky/15314/plamene-pohltili-chatu-v-roznave-pomocnu-ruku-podalo-viacero-hasicov",
-      "time": "2026-12-06T09:00:00+00:00",
-      "cat": "poziar",
-      "region": "kosicky",
-      "src": "kosicak.sk",
-      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/2026-12/1796546266-plamene-pohltili-chatu-v-roznave-pomocnu-ruku-podalo-viacero-hasicov.webp"
     }
   ]
 }

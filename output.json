@@ -1,52 +1,88 @@
 {
-  "generated_at": "2026-12-07T07:53:21.521281+00:00",
+  "generated_at": "2026-12-07T21:03:16.312617+00:00",
   "max_age_hours": 12,
-  "count": 5,
+  "count": 9,
   "items": [
     {
-      "title": "Hasiči v Žilinskom kraji zasahovali minulý týždeň 85-krát",
-      "link": "https://www.teraz.sk/regiony/hasici-v-zilinskom-kraji-zasahovali-mi/1013342-clanok.html",
-      "time": "2026-12-07T07:38:00+00:00",
+      "title": "Taxík v Krompachoch zrazil chodca, ten mu spadol pred auto. Čo nehode predchádzalo?",
+      "link": "https://www.kosicak.sk/clanky/15338/taxik-v-krompachoch-zrazil-chodca-ten-mu-spadol-pred-auto-co-nehode-predchadzalo",
+      "time": "2026-12-07T18:56:00+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "kosicak.sk",
+      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/2026-12/1796669733-taxik-v-krompachoch-zrazil-chodca-ten-mu-spadol-pred-auto-co-nehode-predchadzalo.webp"
+    },
+    {
+      "title": "Požiar v Chminianskych Jakubovanoch takmer skončil tragicky. Na matku s deťmi sa takmer zrútila horiaca strecha",
+      "link": "https://www.presovak.sk/clanky/16623/poziar-v-chminianskych-jakubovanoch-takmer-skoncil-tragicky-na-matku-s-detmi-sa-takmer-zrutila-horiaca-strecha",
+      "time": "2026-12-07T18:44:00+00:00",
       "cat": "poziar",
-      "region": "zilinsky",
-      "src": "teraz.sk",
-      "image": null
+      "region": "presovsky",
+      "src": "presovak.sk",
+      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/2026-12/1796669049-poziar-v-chminianskych-jakubovanoch-takmer-skoncil-tragicky-na-matku-s-detmi-sa-takmer-zrutila-horiaca-strecha.webp"
     },
     {
-      "title": "ZDRŽÍTE SA: V Bratislave na D2 komplikuje premávku nehoda",
-      "link": "https://www.teraz.sk/regiony/zdrzite-sa-v-bratislave-na-d2-komplik/1013340-clanok.html",
-      "time": "2026-12-07T07:32:00+00:00",
+      "title": "Tragická zrážka medzi obcami v okrese Lučenec. Nákladné auto malo zachytiť chodca",
+      "link": "https://www.bystricak.sk/clanky/14087/tragicka-zrazka-medzi-obcami-v-okrese-lucenec-nakladne-auto-malo-zachytit-chodca",
+      "time": "2026-12-07T16:36:00+00:00",
       "cat": "nehoda",
-      "region": "bratislavsky",
-      "src": "teraz.sk",
-      "image": null
+      "region": "banskobystricky",
+      "src": "bystricak.sk",
+      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-12/1796661427-tragicka-zrazka-medzi-obcami-v-okrese-lucenec-nakladne-auto-malo-zachytit-chodca.webp"
     },
     {
-      "title": "Na kruhovom objazde v Martine sa zrazili autá. Strašne sa tam šmýka, tvrdia vodiči, opisujú ďalšie kolízne situácie",
-      "link": "https://www.zilinak.sk/clanky/44498/na-kruhovom-objazde-v-martine-sa-zrazili-auta-strasne-sa-tam-smyka-tvrdia-vodici-opisuju-dalsie-kolizne-situacie",
-      "time": "2026-12-07T07:02:00+00:00",
+      "title": "Tragédia na juhu Slovenska: Chodec neprežil zrážku s nákladným autom",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2093249-tragedia-na-juhu-slovenska-chodec-neprezil-zrazku-s-nakladnym-autom?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-07T16:35:23+00:00",
       "cat": "nehoda",
-      "region": "zilinsky",
-      "src": "zilinak.sk",
-      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-12/1796626941-na-kruhovom-objazde-v-martine-sa-zrazili-auta-strasne-sa-tam-smyka-tvrdia-vodici-opisuju-dalsie-kolizne-situac.webp"
+      "region": "banskobystricky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/07/2573145/4x3-medium/nehoda-chodec.jpg?v=T/w"
     },
     {
-      "title": "Na diaľnici D1 horí kamión, vodiči si musia dať pozor aj v Poprade a to na nehodu",
-      "link": "https://www.presovak.sk/clanky/16601/na-dialnici-d1-hori-kamion-vodici-si-musia-dat-pozor-aj-v-poprade-a-to-na-nehodu",
-      "time": "2026-12-07T07:02:00+00:00",
+      "title": "Na ceste pred Močenkom zo Šale sa zrazilo viacero vozidiel, pri prejazde zvýšte pozornosť",
+      "link": "https://www.nitrak.sk/clanky/12793/na-ceste-pred-mocenkom-zo-sale-sa-zrazilo-viacero-vozidiel-pri-prejazde-zvyste-pozornost",
+      "time": "2026-12-07T16:11:00+00:00",
+      "cat": "nehoda",
+      "region": "nitriansky",
+      "src": "nitrak.sk",
+      "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/sablona-nehoda-3-sneh.webp"
+    },
+    {
+      "title": "VIDEO: Smutný príbeh za požiarom domu v Dolnom Dubovom, obyvateľke len týždeň pred incidentom zomrel ťažko chorý syn",
+      "link": "https://www.trnavak.sk/clanky/13240/video-smutny-pribeh-za-poziarom-domu-v-dolnom-dubovom-obyvatelke-len-tyzden-pred-incidentom-zomrel-tazko-chory-syn",
+      "time": "2026-12-07T12:50:00+00:00",
+      "cat": "poziar",
+      "region": "trnavsky",
+      "src": "trnavak.sk",
+      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796646094-video-smutny-pribeh-za-poziarom-domu-v-dolnom-dubovom-obyvatelke-len-tyzden-pred-incidentom-zomrel-tazko-chory.webp"
+    },
+    {
+      "title": "FOTO: Jedno auto v priekope, druhé v poli. Pod nehody v Nitrianskom kraji sa podpísali opitá vodička aj mladík",
+      "link": "https://www.nitrak.sk/clanky/12784/foto-jedno-auto-v-priekope-druhe-v-poli-pod-nehody-v-nitrianskom-kraji-sa-podpisali-opita-vodicka-aj-mladik",
+      "time": "2026-12-07T11:40:00+00:00",
+      "cat": "nehoda",
+      "region": "nitriansky",
+      "src": "nitrak.sk",
+      "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/2026-12/1796639858-foto-jedno-auto-v-priekope-druhe-v-poli-pod-nehody-v-nitrianskom-kraji-sa-podpisali-opita-vodicka-aj-mladik.webp"
+    },
+    {
+      "title": "Tragická nehoda pri Humennom: V aute, ktoré šoférovala mladá žena, zahynul 16-ročný chlapec",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2092943-tragicka-nehoda-pri-humennom-v-aute-ktore-soferovala-mlada-zena-zahynul-16-rocny-chlapec?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-07T10:58:49+00:00",
+      "cat": "nehoda",
+      "region": "presovsky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/07/2572971/4x3-medium/nehoda-auto-na-streche.jpg?v=7mY"
+    },
+    {
+      "title": "Po tragickej nehode v Poprade, pri ktorej prišla o život mladá Petra, pribudol na danom mieste bilbord pre vodičov",
+      "link": "https://www.presovak.sk/clanky/16607/po-tragickej-nehode-v-poprade-pri-ktorej-prisla-o-zivot-mlada-petra-pribudol-na-danom-mieste-bilbord-pre-vodicov",
+      "time": "2026-12-07T10:00:00+00:00",
       "cat": "nehoda",
       "region": "presovsky",
       "src": "presovak.sk",
-      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/sablona-dialnica-2-horiace-auto.webp"
-    },
-    {
-      "title": "Kolóny, nehody aj nefunkčné semafory. Šoféri v Bratislave a okolí majú pekelný pondelok",
-      "link": "https://www.bratislavak.sk/clanky/16713/kolony-nehody-aj-nefunkcne-semafory-soferi-v-bratislave-a-okoli-maju-pekelny-pondelok",
-      "time": "2026-12-07T06:30:00+00:00",
-      "cat": "nehoda",
-      "region": "bratislavsky",
-      "src": "bratislavak.sk",
-      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1796624941-kolony-nehody-aj-nefunkcne-semafory-soferi-v-bratislave-a-okoli-maju-pekelny-pondelok.webp"
+      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/2026-12/1796636951-po-tragickej-nehode-v-poprade-pri-ktorej-prisla-o-zivot-mlada-petra-pribudol-na-danom-mieste-bilbord-pre-vodic.webp"
     }
   ]
 }

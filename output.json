@@ -1,16 +1,52 @@
 {
-  "generated_at": "2026-12-07T00:07:56.238067+00:00",
+  "generated_at": "2026-12-07T07:53:21.521281+00:00",
   "max_age_hours": 12,
-  "count": 1,
+  "count": 5,
   "items": [
     {
-      "title": "POZOR PRI KÚRENÍ: Aj malá chyba môže spôsobiť požiar",
-      "link": "https://www.teraz.sk/slovensko/pozor-pri-kureni-aj-mala-chyba-moz/1013228-clanok.html",
-      "time": "2026-12-06T12:56:00+00:00",
+      "title": "Hasiči v Žilinskom kraji zasahovali minulý týždeň 85-krát",
+      "link": "https://www.teraz.sk/regiony/hasici-v-zilinskom-kraji-zasahovali-mi/1013342-clanok.html",
+      "time": "2026-12-07T07:38:00+00:00",
       "cat": "poziar",
-      "region": null,
+      "region": "zilinsky",
       "src": "teraz.sk",
       "image": null
+    },
+    {
+      "title": "ZDRŽÍTE SA: V Bratislave na D2 komplikuje premávku nehoda",
+      "link": "https://www.teraz.sk/regiony/zdrzite-sa-v-bratislave-na-d2-komplik/1013340-clanok.html",
+      "time": "2026-12-07T07:32:00+00:00",
+      "cat": "nehoda",
+      "region": "bratislavsky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Na kruhovom objazde v Martine sa zrazili autá. Strašne sa tam šmýka, tvrdia vodiči, opisujú ďalšie kolízne situácie",
+      "link": "https://www.zilinak.sk/clanky/44498/na-kruhovom-objazde-v-martine-sa-zrazili-auta-strasne-sa-tam-smyka-tvrdia-vodici-opisuju-dalsie-kolizne-situacie",
+      "time": "2026-12-07T07:02:00+00:00",
+      "cat": "nehoda",
+      "region": "zilinsky",
+      "src": "zilinak.sk",
+      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-12/1796626941-na-kruhovom-objazde-v-martine-sa-zrazili-auta-strasne-sa-tam-smyka-tvrdia-vodici-opisuju-dalsie-kolizne-situac.webp"
+    },
+    {
+      "title": "Na diaľnici D1 horí kamión, vodiči si musia dať pozor aj v Poprade a to na nehodu",
+      "link": "https://www.presovak.sk/clanky/16601/na-dialnici-d1-hori-kamion-vodici-si-musia-dat-pozor-aj-v-poprade-a-to-na-nehodu",
+      "time": "2026-12-07T07:02:00+00:00",
+      "cat": "nehoda",
+      "region": "presovsky",
+      "src": "presovak.sk",
+      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/sablona-dialnica-2-horiace-auto.webp"
+    },
+    {
+      "title": "Kolóny, nehody aj nefunkčné semafory. Šoféri v Bratislave a okolí majú pekelný pondelok",
+      "link": "https://www.bratislavak.sk/clanky/16713/kolony-nehody-aj-nefunkcne-semafory-soferi-v-bratislave-a-okoli-maju-pekelny-pondelok",
+      "time": "2026-12-07T06:30:00+00:00",
+      "cat": "nehoda",
+      "region": "bratislavsky",
+      "src": "bratislavak.sk",
+      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1796624941-kolony-nehody-aj-nefunkcne-semafory-soferi-v-bratislave-a-okoli-maju-pekelny-pondelok.webp"
     }
   ]
 }

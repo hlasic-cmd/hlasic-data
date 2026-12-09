@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T19:26:48.319523+00:00",
+  "generated_at": "2026-12-09T04:11:11.577000+00:00",
   "max_age_hours": 12,
-  "count": 11,
+  "count": 3,
   "items": [
     {
       "title": "FOTO: Na stavbe diaľnice D3 na Kysuciach zasahovali hasiči. Horieť začal vrtný stroj",
@@ -29,78 +29,6 @@
       "region": "bratislavsky",
       "src": "teraz.sk",
       "image": null
-    },
-    {
-      "title": "Poznáte tohto muža? Pod zámienkou nehody  mal vylákať od ženy tisíce eur, pátra po ňom polícia",
-      "link": "https://www.pravda.sk/spravy/domace/clanok/2093937-poznate-tohto-muza-pod-zamienkou-nehody-mal-vylakat-od-zeny-tisice-eur-patra-po-nom-policia?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-08T14:44:05+00:00",
-      "cat": "nehoda",
-      "region": "bratislavsky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/08/2573791/4x3-medium/patranie.jpg?v=Osc"
-    },
-    {
-      "title": "Hral priveľa GTA 6? 14-ročný chlapec autom unikal policajtom, napokon nabúral",
-      "link": "https://www.pravda.sk/spravy/domace/clanok/2093853-hral-privela-gta-6-14-rocny-chlapec-autom-unikal-policajtom-napokon-nabural?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-08T13:48:06+00:00",
-      "cat": "nehoda",
-      "region": "presovsky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/01/2570373/4x3-medium/nahanacka-hradza-policiasr.jpg?v=T/w"
-    },
-    {
-      "title": "FOTO: Vážna nehoda kamiónov medzi okresmi Trnava a Senica uzavrela hlavný ťah. Jeden z vodičov skončil v nemocnici",
-      "link": "https://www.trnavak.sk/clanky/13258/foto-vazna-nehoda-kamionov-medzi-okresmi-trnava-a-senica-uzavrela-hlavny-tah-jeden-z-vodicov-skoncil-v-nemocnici",
-      "time": "2026-12-08T12:59:00+00:00",
-      "cat": "nehoda",
-      "region": "trnavsky",
-      "src": "trnavak.sk",
-      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796745511-foto-vazna-nehoda-kamionov-medzi-okresmi-trnava-a-senica-uzavrela-hlavny-tah-jeden-z-vodicov-skoncil-v-nemocni.webp"
-    },
-    {
-      "title": "FOTO: Dopravná nehoda pri Ilave skomplikovala premávku na D1. Jeden pruh bol uzavretý, polícia apeluje na vodičov",
-      "link": "https://www.trencinak.sk/clanky/14804/foto-dopravna-nehoda-pri-ilave-skomplikovala-premavku-na-d1-jeden-pruh-bol-uzavrety-policia-apeluje-na-vodicov",
-      "time": "2026-12-08T12:42:00+00:00",
-      "cat": "nehoda",
-      "region": "trenciansky",
-      "src": "trencinak.sk",
-      "image": "https://www.trencinak.sk/assets/images/tn/articles/img-1/2026-12/1796744130-foto-dopravna-nehoda-pri-ilave-skomplikovala-premavku-na-d1-jeden-pruh-bol-uzavrety-policia-apeluje-na-vodicov.webp"
-    },
-    {
-      "title": "FOTO: Vážna nehoda v bratislavskom Starom Meste. Zrazili sa dve autá a autobus MHD, vodiča museli vystrihávať hasiči",
-      "link": "https://www.bratislavak.sk/clanky/16749/foto-vazna-nehoda-v-bratislavskom-starom-meste-zrazili-sa-dve-auta-a-autobus-mhd-vodica-museli-vystrihavat-hasici",
-      "time": "2026-12-08T11:15:00+00:00",
-      "cat": "nehoda",
-      "region": "bratislavsky",
-      "src": "bratislavak.sk",
-      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1796727490-foto-vazna-nehoda-v-bratislavskom-starom-meste-zrazili-sa-dve-auta-a-autobus-mhd-vodica-museli-vystrihavat-has.webp"
-    },
-    {
-      "title": "Tragédia na juhu Slovenska: auto vrazilo do budovy pošty, záchranári už vodičke nedokázali pomôcť",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2093639-tragedia-na-juhu-slovenska-auto-vrazilo-do-budovy-posty-zachranari-uz-vodicke-nedokazali-pomoct?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-08T10:11:36+00:00",
-      "cat": "nehoda",
-      "region": "banskobystricky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/08/2573505/4x3-medium/933472394-1156913453363139-2987346578821700624-n.jpg?v=J7Y"
-    },
-    {
-      "title": "FOTO: Nehoda pri Veľkom Krtíši skončila tragicky. Auto skončilo v budove pošty, vodička zraneniam podľahla",
-      "link": "https://www.bystricak.sk/clanky/14093/foto-nehoda-pri-velkom-krtisi-skoncila-tragicky-auto-skoncilo-v-budove-posty-vodicka-zraneniam-podlahla",
-      "time": "2026-12-08T09:45:00+00:00",
-      "cat": "nehoda",
-      "region": "banskobystricky",
-      "src": "bystricak.sk",
-      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-12/1796722580-foto-nehoda-pri-velkom-krtisi-skoncila-tragicky-auto-skoncilo-v-budove-posty-vodicka-zraneniam-podlahla.webp"
-    },
-    {
-      "title": "VIDEO: Rodiny z Kolačkova by po požiari mohli bývať v Revúcej. Obyvatelia sa búria, primátorka prehovorila o situácii",
-      "link": "https://www.bystricak.sk/clanky/14091/video-rodiny-z-kolackova-by-po-poziari-mohli-byvat-v-revucej-obyvatelia-sa-buria-primatorka-prehovorila-o-situacii",
-      "time": "2026-12-08T09:20:00+00:00",
-      "cat": "poziar",
-      "region": "banskobystricky",
-      "src": "bystricak.sk",
-      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-12/1796721066-video-rodiny-z-kolackova-by-po-poziari-mohli-byvat-v-revucej-obyvatelia-sa-buria-primatorka-prehovorila-o-situ.webp"
     }
   ]
 }

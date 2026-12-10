@@ -1,6 +1,61 @@
 {
-  "generated_at": "2026-12-10T07:09:16.801273+00:00",
+  "generated_at": "2026-12-10T23:59:47.697208+00:00",
   "max_age_hours": 12,
-  "count": 0,
-  "items": []
+  "count": 6,
+  "items": [
+    {
+      "title": "Požiar v centre Bratislavy: Na Karadžičovej zasahujú hasiči, doprava je obmedzená",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2095839-aktualne-poziar-v-bratislave-na-karadzicovej-zasahuje-osem-hasicskych-vozidiel-ulicu-zahalil-husty-dym?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-10T21:15:00+00:00",
+      "cat": "poziar",
+      "region": "bratislavsky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/08/14/2518543/4x3-medium/poziar-poziarnici-ohen-hasenie-hasici.jpg?v=EoY"
+    },
+    {
+      "title": "Na Karadžičovej ulici vypukol požiar: zasahuje osem hasičských vozidiel, okolím sa šíri hustý dym",
+      "link": "https://www.bratislavak.sk/clanky/16809/na-karadzicovej-ulici-vypukol-poziar-zasahuje-osem-hasicskych-vozidiel-okolim-sa-siri-husty-dym",
+      "time": "2026-12-10T20:42:00+00:00",
+      "cat": "poziar",
+      "region": "bratislavsky",
+      "src": "bratislavak.sk",
+      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1796935404-na-karadzicovej-ulici-vypukol-poziar-zasahuje-osem-hasicskych-vozidiel-okolim-sa-siri-husty-dym.webp"
+    },
+    {
+      "title": "Vodiči pozor, nehoda viacerých áut ochromila cestu I/66. Úsek pri Brezne je neprejazdný",
+      "link": "https://www.bystricak.sk/clanky/14140/vodici-pozor-nehoda-viacerych-aut-ochromila-cestu-i66-usek-pri-brezne-je-neprejazdny",
+      "time": "2026-12-10T18:41:00+00:00",
+      "cat": "nehoda",
+      "region": "banskobystricky",
+      "src": "bystricak.sk",
+      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/sablona-nehoda-2-dialnica.webp"
+    },
+    {
+      "title": "FOTO: Dramatický zásah v Chtelnici: Požiar zachvátil rodinný dom, obyvatelia hasili vedrami ešte pred príchodom hasičov",
+      "link": "https://www.trnavak.sk/clanky/13296/foto-dramaticky-zasah-v-chtelnici-poziar-zachvatil-rodinny-dom-obyvatelia-hasili-vedrami-este-pred-prichodom-hasicov",
+      "time": "2026-12-10T18:05:00+00:00",
+      "cat": "poziar",
+      "region": "trnavsky",
+      "src": "trnavak.sk",
+      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796925882-foto-dramaticky-zasah-v-chtelnici-poziar-zachvatil-rodinny-dom-obyvatelia-hasili-vedrami-este-pred-prichodom-h.webp"
+    },
+    {
+      "title": "Ekologická havária v Bratislave: Ropné látky prenikli do Malého Dunaja. Prístav čaká rozsiahle čistenie",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2095749-ekologicka-havaria-v-bratislave-ropne-latky-prenikli-do-maleho-dunaja-pristav-caka-rozsiahle-cistenie?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-10T17:45:00+00:00",
+      "cat": "nehoda",
+      "region": "bratislavsky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/10/2575073/4x3-medium/unik-ropnych-produktov-bratislava-maly-dunaj.jpg?v=T/w"
+    },
+    {
+      "title": "Na Dunaji v Bratislave unikla ropa. Na vyčistenie musia z prístavu premiestniť lode",
+      "link": "https://dennikn.sk/5903257/na-dunaji-v-bratislave-unikla-ropa-verejnost-sa-to-dozvedela-po-tyzdni/",
+      "time": "2026-12-10T16:25:24+00:00",
+      "cat": "nehoda",
+      "region": "bratislavsky",
+      "src": "dennikn.sk",
+      "image": "https://img.dennikn.sk/wp-static/2022/09/DSC8377.jpg?w=450&amp;h=300&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;s=333966055a12e80b994576f3e1a5cdb3"
+    }
+  ]
 }

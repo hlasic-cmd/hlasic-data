@@ -1,133 +1,16 @@
 {
-  "generated_at": "2026-12-11T13:43:46.894170+00:00",
+  "generated_at": "2026-12-12T06:45:42.877861+00:00",
   "max_age_hours": 12,
-  "count": 14,
+  "count": 1,
   "items": [
     {
-      "title": "SHMÚ zvýšil v niektorých okresoch výstrahu pred snežením na 2. stupeň",
-      "link": "https://www.teraz.sk/slovensko/shmu-zvysil-v-niektorych-okresoch-v/1014780-clanok.html",
-      "time": "2026-12-11T13:32:00+00:00",
-      "cat": "burka",
-      "region": "zilinsky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Dráma na gymnáziu v Skalici. Študent údajne vyskočil z okna na druhom poschodí, zasahovať musel vrtuľník",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2096299-drama-na-gymnaziu-v-skalici-student-udajne-vyskocil-z-okna-na-druhom-poschodi-zasahovat-musel-vrtulnik?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-11T13:23:20+00:00",
-      "cat": "zasah",
-      "region": "trnavsky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2019/03/14/4x3-medium/policia-policajne-auta.jpg?v=SpY"
-    },
-    {
-      "title": "Vážna nehoda v Skalici: Študent vypadol z druhého poschodia gymnázia, na miesto bol vyslaný vrtuľník",
-      "link": "https://www.trnavak.sk/clanky/13307/vazna-nehoda-v-skalici-student-vypadol-z-druheho-poschodia-gymnazia-na-miesto-bol-vyslany-vrtulnik",
-      "time": "2026-12-11T13:22:00+00:00",
+      "title": "VIDEO: Kuriéra na Slavíne pritlačilo počas roznášky auto k betónovému múru, vyslobodzovať ho museli hasiči",
+      "link": "https://www.bratislavak.sk/clanky/16825/video-kuriera-na-slavine-pritlacilo-pocas-roznasky-auto-k-betonovemu-muru-vyslobodzovat-ho-museli-hasici",
+      "time": "2026-12-11T20:28:00+00:00",
       "cat": "nehoda",
-      "region": "trnavsky",
-      "src": "trnavak.sk",
-      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796995408-vazna-nehoda-v-skalici-student-vypadol-z-druheho-poschodia-gymnazia-na-miesto-bol-vyslany-vrtulnik.webp"
-    },
-    {
-      "title": "Na gymnáziu v Skalici zasahujú záchranári aj vrtuľník",
-      "link": "https://www.teraz.sk/regiony/na-gymnaziu-v-skalici-zasahuju-zachra/1014773-clanok.html",
-      "time": "2026-12-11T13:18:00+00:00",
-      "cat": "zasah",
-      "region": "trnavsky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Odborníci: Most vo Svidníku je v havarijnom stave, treba postaviť nový",
-      "link": "https://www.teraz.sk/regiony/odbornici-most-vo-svidniku-je-v-havar/1014770-clanok.html",
-      "time": "2026-12-11T13:15:00+00:00",
-      "cat": "nehoda",
-      "region": "presovsky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "NEHODA TROCH ÁUT: V Košiciach je obmedzená doprava",
-      "link": "https://www.teraz.sk/regiony/nehoda-troch-aut-v-kosiciach-je-obmed/1014769-clanok.html",
-      "time": "2026-12-11T13:13:00+00:00",
-      "cat": "nehoda",
-      "region": "kosicky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Most vo Svidníku je v havarijnom stave, musia postaviť nový. Mesto peniaze nemá, dúfa v pomoc župy",
-      "link": "https://korzar.sme.sk/presov/c/most-vo-svidniku-je-v-havarijnom-stave-musia-postavit-novy-mesto-peniaze-nema-dufa-v-pomoc-zupy?utm_source=rss&utm_medium=feed&utm_campaign=korzar-rss",
-      "time": "2026-12-11T13:11:06+00:00",
-      "cat": "nehoda",
-      "region": "presovsky",
-      "src": "korzar.sme.sk",
-      "image": "https://image.smedata.sk/image/w660-h440/01a26537-4e7f-71c6-b85e-1440e3a77b24.jpg"
-    },
-    {
-      "title": "Na frekventovanom úseku pri Košiciach došlo k hromadnej dopravnej nehode, počítajte s obmedzeniami",
-      "link": "https://www.kosicak.sk/clanky/15412/na-frekventovanom-useku-pri-kosiciach-doslo-k-hromadnej-dopravnej-nehode-pocitajte-s-obmedzeniami",
-      "time": "2026-12-11T12:45:00+00:00",
-      "cat": "nehoda",
-      "region": "kosicky",
-      "src": "kosicak.sk",
-      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/2026-12/1796993183-na-frekventovanom-useku-pri-kosiciach-doslo-k-hromadnej-dopravnej-nehode-pocitajte-s-obmedzeniami.webp"
-    },
-    {
-      "title": "V Trnave malo auto zraziť ženu na priechode pre chodcov. Polícia pátra po svedkoch, pomôžu aj kamerové záznamy",
-      "link": "https://www.trnavak.sk/clanky/13306/v-trnave-malo-auto-zrazit-zenu-na-priechode-pre-chodcov-policia-patra-po-svedkoch-pomozu-aj-kamerove-zaznamy",
-      "time": "2026-12-11T12:30:00+00:00",
-      "cat": "nehoda",
-      "region": "trnavsky",
-      "src": "trnavak.sk",
-      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1796990758-v-trnave-malo-auto-zrazit-zenu-na-priechode-pre-chodcov-policia-patra-po-svedkoch-pomozu-aj-kamerove-zaznamy.webp"
-    },
-    {
-      "title": "V Banskej Štiavnici zrazila cúvajúca dodávka 70-ročnú chodkyňu. Ženu previezli do nemocnice",
-      "link": "https://www.bystricak.sk/clanky/14154/v-banskej-stiavnici-zrazila-cuvajuca-dodavka-70-rocnu-chodkynu-zenu-previezli-do-nemocnice",
-      "time": "2026-12-11T12:30:00+00:00",
-      "cat": "nehoda",
-      "region": "banskobystricky",
-      "src": "bystricak.sk",
-      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-12/1796991048-v-banskej-stiavnici-zrazila-cuvajuca-dodavka-70rocnu-chodkynu-zenu-previezli-do-nemocnice.webp"
-    },
-    {
-      "title": "Hľadajú svedkov nehody v Trnave:Vodič mal na priechode zraziť chodkyňu",
-      "link": "https://www.teraz.sk/regiony/hladaju-svedkov-nehody-v-trnavevodic/1014736-clanok.html",
-      "time": "2026-12-11T12:14:00+00:00",
-      "cat": "nehoda",
-      "region": "trnavsky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Polícia pátra po 17-ročnom Dávidovi z Prievidze, na sebe mal rifle s roztrhnutou nohavicou",
-      "link": "https://www.trencinak.sk/clanky/14860/policia-patra-po-17-rocnom-davidovi-z-prievidze-na-sebe-mal-rifle-s-roztrhnutou-nohavicou",
-      "time": "2026-12-11T10:55:00+00:00",
-      "cat": "patranie",
-      "region": "trenciansky",
-      "src": "trencinak.sk",
-      "image": "https://www.trencinak.sk/assets/images/tn/articles/img-1/2026-12/1796980030-policia-patra-po-17rocnom-davidovi-z-prievidze-na-sebe-mal-rifle-s-roztrhnutou-nohavicou.webp"
-    },
-    {
-      "title": "FOTO: Na ceste v Čachticiach sa stala tragická nehoda: Zrážku s autom neprežil 47-ročný cyklista",
-      "link": "https://www.trencinak.sk/clanky/14856/foto-na-ceste-v-cachticiach-sa-stala-tragicka-nehoda-zrazku-s-autom-neprezil-47-rocny-cyklista",
-      "time": "2026-12-11T08:20:00+00:00",
-      "cat": "nehoda",
-      "region": "trenciansky",
-      "src": "trencinak.sk",
-      "image": "https://www.trencinak.sk/assets/images/tn/articles/img-1/2026-12/1796976687-foto-na-ceste-v-cachticiach-sa-stala-tragicka-nehoda-zrazku-s-autom-neprezil-47rocny-cyklista.webp"
-    },
-    {
-      "title": "Posledný pracovný deň si na cestách Prešovského kraja pripravil obmedzenia, hlásite nehodu aj pokazený autobus",
-      "link": "https://www.presovak.sk/clanky/16689/posledny-pracovny-den-si-na-cestach-presovskeho-kraja-pripravil-obmedzenia-hlasite-nehodu-aj-pokazeny-autobus",
-      "time": "2026-12-11T07:04:00+00:00",
-      "cat": "nehoda",
-      "region": "presovsky",
-      "src": "presovak.sk",
-      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/sablona-nehoda-2-dialnica.webp"
+      "region": "bratislavsky",
+      "src": "bratislavak.sk",
+      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1797021272-video-kuriera-na-slavine-pritlacilo-pocas-roznasky-auto-k-betonovemu-muru-vyslobodzovat-ho-museli-hasici.webp"
     }
   ]
 }

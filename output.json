@@ -1,16 +1,34 @@
 {
-  "generated_at": "2026-12-12T06:45:42.877861+00:00",
+  "generated_at": "2026-12-12T22:45:03.418850+00:00",
   "max_age_hours": 12,
-  "count": 1,
+  "count": 3,
   "items": [
     {
-      "title": "VIDEO: Kuriéra na Slavíne pritlačilo počas roznášky auto k betónovému múru, vyslobodzovať ho museli hasiči",
-      "link": "https://www.bratislavak.sk/clanky/16825/video-kuriera-na-slavine-pritlacilo-pocas-roznasky-auto-k-betonovemu-muru-vyslobodzovat-ho-museli-hasici",
-      "time": "2026-12-11T20:28:00+00:00",
+      "title": "VIDEO: Na parkovisku pred hotelom vo Vranove nad Topľou horelo auto, dym bolo vidieť z diaľky",
+      "link": "https://www.presovak.sk/clanky/16704/video-na-parkovisku-pred-hotelom-vo-vranove-nad-toplou-horelo-auto-dym-bolo-vidiet-z-dialky",
+      "time": "2026-12-12T13:05:00+00:00",
+      "cat": "poziar",
+      "region": "presovsky",
+      "src": "presovak.sk",
+      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/2026-12/1797080691-video-na-parkovisku-pred-hotelom-vo-vranove-nad-toplou-horelo-auto-dym-bolo-vidiet-z-dialky.webp"
+    },
+    {
+      "title": "Len 4-ročný chlapec naštartoval auto a nabúral do lampy. Polícia riešila netradičnú nehodu v okrese Trebišov",
+      "link": "https://www.kosicak.sk/clanky/15417/len-4-rocny-chlapec-nastartoval-auto-a-nabural-do-lampy-policia-riesila-netradicnu-nehodu-v-okrese-trebisov",
+      "time": "2026-12-12T12:32:00+00:00",
       "cat": "nehoda",
-      "region": "bratislavsky",
-      "src": "bratislavak.sk",
-      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1797021272-video-kuriera-na-slavine-pritlacilo-pocas-roznasky-auto-k-betonovemu-muru-vyslobodzovat-ho-museli-hasici.webp"
+      "region": "kosicky",
+      "src": "kosicak.sk",
+      "image": "https://www.kosicak.sk/assets/images/ke/articles/img-1/2026-12/1797078698-len-4rocny-chlapec-nastartoval-auto-a-nabural-do-lampy-policia-riesila-netradicnu-nehodu-v-okrese-trebisov.webp"
+    },
+    {
+      "title": "Na ceste v Rimavskej Sobote sa zrazili tri vozidlá. Cesta je neprejazdná",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2096799-na-ceste-v-rimavskej-sobote-sa-zrazili-tri-vozidla-cesta-je-neprejazdna?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-12T12:03:33+00:00",
+      "cat": "nehoda",
+      "region": "banskobystricky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/06/09/4x3-medium/dron-policia-policajt-pz_01.jpg?v=T/w"
     }
   ]
 }

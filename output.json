@@ -1,25 +1,52 @@
 {
-  "generated_at": "2026-12-16T05:57:08.601836+00:00",
+  "generated_at": "2026-12-16T16:30:02.163196+00:00",
   "max_age_hours": 12,
-  "count": 2,
+  "count": 5,
   "items": [
     {
-      "title": "Exposlanec Otto Brixi prežil hromadnú nehodu na D1: „V tých sekundách som mohol byť mŕtvy“",
-      "link": "https://www.zilinak.sk/clanky/44711/exposlanec-otto-brixi-prezil-hromadnu-nehodu-na-d1-v-tych-sekundach-som-mohol-byt-mrtvy",
-      "time": "2026-12-15T22:04:00+00:00",
+      "title": "V obci Konská pri Žiline horí strecha reštaurácie, zasahujú profesionálni aj dobrovoľní hasiči",
+      "link": "https://www.aktuality.sk/clanok/RwKSMpV/v-obci-konska-pri-ziline-hori-strecha-restauracie-zasahuju-profesionalni-aj-dobrovolni-hasici/",
+      "time": "2026-12-16T14:17:08+00:00",
+      "cat": "poziar",
+      "region": "zilinsky",
+      "src": "aktuality.sk",
+      "image": "https://img.aktuality.sk/foto/poziar-strechy-restauracie-v-obci-konska-v-okrese-zilina/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/5zPktkpTURBXy85ZGU1MWM5M2I5NzU1NjlkZjU3MTE0NTU3NWExMDg4Yy5qcGeSlQMAZs0IAM0EgJUCzQfQAMLD?st=0994vfAY_wjrsyNAOO7JWGdhQagoKqpcScFSTiWMIZQ&ts=1797375600&e=0"
+    },
+    {
+      "title": "FOTO: Na Orave došlo k hrozivej nehode. Autá sa čelne zrazili, jedno vyletelo z cesty",
+      "link": "https://www.zilinak.sk/clanky/44729/foto-na-orave-doslo-k-hrozivej-nehode-auta-sa-celne-zrazili-jedno-vyletelo-z-cesty",
+      "time": "2026-12-16T14:00:00+00:00",
       "cat": "nehoda",
       "region": "zilinsky",
       "src": "zilinak.sk",
-      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-12/1797372504-exposlanec-otto-brixi-prezil-hromadnu-nehodu-na-d1-v-tych-sekundach-som-mohol-byt-mrtvy.webp"
+      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-12/1797426987-foto-na-orave-doslo-k-hrozivej-nehode-auta-sa-celne-zrazili-jedno-vyletelo-z-cesty.webp"
     },
     {
-      "title": "Na diaľnici D1 pri Liptovskom Hrádku sa zrazili desiatky áut, diaľnica je obojsmerne uzavretá",
-      "link": "https://www.aktuality.sk/clanok/EK5TdZZ/na-dialnici-d1-pri-liptovskom-hradku-doslo-k-hromadnej-dopravnej-nehode-dialnica-je-obojsmerne-uzavreta/",
-      "time": "2026-12-15T20:03:32+00:00",
+      "title": "Aktuálne z dopravy: V Dunajskej Strede sa zrazili dve autá, polícia upozornila aj na havarované vozidlo na Záhorí",
+      "link": "https://www.trnavak.sk/clanky/13356/aktualne-z-dopravy-v-dunajskej-strede-sa-zrazili-dve-auta-policia-upozornila-aj-na-havarovane-vozidlo-na-zahori",
+      "time": "2026-12-16T11:45:00+00:00",
+      "cat": "nehoda",
+      "region": "trnavsky",
+      "src": "trnavak.sk",
+      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1797423906-aktualne-z-dopravy-v-dunajskej-strede-sa-zrazili-dve-auta-policia-upozornila-aj-na-havarovane-vozidlo-na-zahor.webp"
+    },
+    {
+      "title": "FOTO: Z domu sa valil hustý dym, strechu zachvátil oheň. Nočný požiar v okrese Šaľa zamestnal desiatky hasičov",
+      "link": "https://www.nitrak.sk/clanky/12885/foto-z-domu-sa-valil-husty-dym-strechu-zachvatil-ohen-nocny-poziar-v-okrese-sala-zamestnal-desiatky-hasicov",
+      "time": "2026-12-16T10:20:00+00:00",
+      "cat": "poziar",
+      "region": "nitriansky",
+      "src": "nitrak.sk",
+      "image": "https://www.nitrak.sk/assets/images/nr/articles/img-1/2026-12/1797414770-foto-z-domu-sa-valil-husty-dym-strechu-zachvatil-ohen-nocny-poziar-v-okrese-sala-zamestnal-desiatky-hasicov.webp"
+    },
+    {
+      "title": "Havária kotolne prerušila dodávky tepla a teplej vody v časti Prešova",
+      "link": "https://korzar.sme.sk/presov/c/havaria-kotolne-prerusila-dodavky-tepla-a-teplej-vody-v-casti-presova?utm_source=rss&utm_medium=feed&utm_campaign=korzar-rss",
+      "time": "2026-12-16T08:25:38+00:00",
       "cat": "nehoda",
       "region": "presovsky",
-      "src": "aktuality.sk",
-      "image": "https://img.aktuality.sk/foto/auta-stoja-na-dialnici-d1-po-hromadnej-dopravnej-nehode-pri-liptovskom-hradku/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/_SJktkqTURBXy9iNDVhZjVjNTlkZTcwNjNjYTQ1MzQ0MzBhOTZiYWE5Yy5qcGVnkpUDAHPNCADNBICVAs0H0ADCww?st=saUkqHH-0ZAL75lIaa_ivYzZlViCJA5Ev2PyRzVsavs&ts=1797375600&e=0"
+      "src": "korzar.sme.sk",
+      "image": "https://image.smedata.sk/image/w660-h440/1ef87cd3-da80-64ca-9348-0fa2bd34e0f3.jpg"
     }
   ]
 }

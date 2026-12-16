@@ -1,133 +1,25 @@
 {
-  "generated_at": "2026-12-15T12:15:15.590540+00:00",
+  "generated_at": "2026-12-16T05:57:08.601836+00:00",
   "max_age_hours": 12,
-  "count": 14,
+  "count": 2,
   "items": [
     {
-      "title": "FOTO: Pri požiari vo Zvolene zhorel byt mestského policajta do tla. Zostalo mu len oblečenie, ktoré mal na sebe",
-      "link": "https://www.bystricak.sk/clanky/14180/foto-pri-poziari-vo-zvolene-zhorel-byt-mestskeho-policajta-do-tla-zostalo-mu-len-oblecenie-ktore-mal-na-sebe",
-      "time": "2026-12-15T11:30:00+00:00",
-      "cat": "poziar",
-      "region": "banskobystricky",
-      "src": "bystricak.sk",
-      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-12/1797333393-foto-pri-poziari-vo-zvolene-zhorel-byt-mestskeho-policajta-do-tla-zostalo-mu-len-oblecenie-ktore-mal-na-sebe.webp"
-    },
-    {
-      "title": "Kam sa podel 47-ročný Jaroslav z Turia? Večer odišiel z domu, už pár dní sa nikomu neozval. Polícia prosí o pomoc",
-      "link": "https://www.zilinak.sk/clanky/44700/kam-sa-podel-47-rocny-jaroslav-z-turia-vecer-odisiel-z-domu-uz-par-dni-sa-nikomu-neozval-policia-prosi-o-pomoc",
-      "time": "2026-12-15T11:15:00+00:00",
-      "cat": "patranie",
+      "title": "Exposlanec Otto Brixi prežil hromadnú nehodu na D1: „V tých sekundách som mohol byť mŕtvy“",
+      "link": "https://www.zilinak.sk/clanky/44711/exposlanec-otto-brixi-prezil-hromadnu-nehodu-na-d1-v-tych-sekundach-som-mohol-byt-mrtvy",
+      "time": "2026-12-15T22:04:00+00:00",
+      "cat": "nehoda",
       "region": "zilinsky",
       "src": "zilinak.sk",
-      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-12/1797331513-kam-sa-podel-47rocny-jaroslav-z-turia-vecer-odisiel-z-domu-uz-par-dni-sa-nikomu-neozval-policia-prosi-o-pomoc.webp"
+      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-12/1797372504-exposlanec-otto-brixi-prezil-hromadnu-nehodu-na-d1-v-tych-sekundach-som-mohol-byt-mrtvy.webp"
     },
     {
-      "title": "Pozor na nehodu na križovatke v Prešove. Premávku riadi polícia",
-      "link": "https://www.presovak.sk/clanky/16739/pozor-na-nehodu-na-krizovatke-v-presove-premavku-riadi-policia",
-      "time": "2026-12-15T11:10:00+00:00",
+      "title": "Na diaľnici D1 pri Liptovskom Hrádku sa zrazili desiatky áut, diaľnica je obojsmerne uzavretá",
+      "link": "https://www.aktuality.sk/clanok/EK5TdZZ/na-dialnici-d1-pri-liptovskom-hradku-doslo-k-hromadnej-dopravnej-nehode-dialnica-je-obojsmerne-uzavreta/",
+      "time": "2026-12-15T20:03:32+00:00",
       "cat": "nehoda",
       "region": "presovsky",
-      "src": "presovak.sk",
-      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/2026-12/1797332949-pozor-na-nehodu-na-krizovatke-v-presove-premavku-riadi-policia.webp"
-    },
-    {
-      "title": "Hasiči na Kysuciach bijú na poplach. Táto cesta je pokrytá hrubou vrstvou ľadu, hrozia nehody",
-      "link": "https://www.zilinak.sk/clanky/44701/hasici-na-kysuciach-biju-na-poplach-tato-cesta-je-pokryta-hrubou-vrstvou-ladu-hrozia-nehody",
-      "time": "2026-12-15T10:45:00+00:00",
-      "cat": "nehoda",
-      "region": "zilinsky",
-      "src": "zilinak.sk",
-      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-12/1797330529-hasici-na-kysuciach-biju-na-poplach-tato-cesta-je-pokryta-hrubou-vrstvou-ladu-hrozia-nehody.webp"
-    },
-    {
-      "title": "Slovenské cesty sa menia na klzisko. Pri Žiline sa zrazili štyri vozidlá, večer hrozia ďalšie komplikácie",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2098539-slovenske-cesty-sa-menia-na-klzisko-pri-ziline-sa-zrazili-styri-vozidla-vecer-hrozia-dalsie-komplikacie?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-15T10:25:48+00:00",
-      "cat": "nehoda",
-      "region": "zilinsky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/15/2576975/4x3-medium/zilina-nehoda.jpg?v=T/w"
-    },
-    {
-      "title": "ZDRŽÍTE SA: Cesta I/18 pri Žiline je pre dopravnú nehodu uzavretá",
-      "link": "https://www.teraz.sk/regiony/zdrzite-sa-cesta-i18-pri-ziline-je/1015570-clanok.html",
-      "time": "2026-12-15T10:05:00+00:00",
-      "cat": "nehoda",
-      "region": "zilinsky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "VIDEO: Vážne nehody pri Galante i Senici: Kamióny sa zrazili s osobnými autami, vodiči sa zdržia",
-      "link": "https://www.trnavak.sk/clanky/13336/video-vazne-nehody-pri-galante-i-senici-kamiony-sa-zrazili-s-osobnymi-autami-vodici-sa-zdrzia",
-      "time": "2026-12-15T09:57:00+00:00",
-      "cat": "nehoda",
-      "region": "trnavsky",
-      "src": "trnavak.sk",
-      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1797332649-video-vazne-nehody-pri-galante-i-senici-kamiony-sa-zrazili-s-osobnymi-autami-vodici-sa-zdrzia.webp"
-    },
-    {
-      "title": "Richard z okresu Žarnovica je nezvestný. Polícia aj pátrací tím žiadajú verejnosť o pomoc",
-      "link": "https://www.bystricak.sk/clanky/14178/richard-z-okresu-zarnovica-je-nezvestny-policia-aj-patraci-tim-ziadaju-verejnost-o-pomoc",
-      "time": "2026-12-15T09:30:00+00:00",
-      "cat": "patranie",
-      "region": "banskobystricky",
-      "src": "bystricak.sk",
-      "image": "https://www.bystricak.sk/assets/images/bb/articles/img-1/2026-12/1797325082-richard-z-okresu-zarnovica-je-nezvestny-policia-aj-patraci-tim-ziadaju-verejnost-o-pomoc.webp"
-    },
-    {
-      "title": "Pozor, pribudla nehoda medzi Prievidzou a Nedožermi: Premávku púšťajú striedavo, vodiči sa zdržia",
-      "link": "https://www.trencinak.sk/clanky/14890/pozor-pribudla-nehoda-medzi-prievidzou-a-nedozermi-premavku-pustaju-striedavo-vodici-sa-zdrzia",
-      "time": "2026-12-15T09:10:00+00:00",
-      "cat": "nehoda",
-      "region": "trenciansky",
-      "src": "trencinak.sk",
-      "image": "https://www.trencinak.sk/assets/images/tn/articles/img-1/2026-12/1797325804-pozor-pribudla-nehoda-medzi-prievidzou-a-nedozermi-premavku-pustaju-striedavo-vodici-sa-zdrzia.webp"
-    },
-    {
-      "title": "Polícia upozorňuje vodičov Trenčianskeho kraja: Na cestách sa tvorí nebezpečná poľadovica",
-      "link": "https://www.trencinak.sk/clanky/14889/policia-upozornuje-vodicov-trencianskeho-kraja-na-cestach-sa-tvori-nebezpecna-poladovica",
-      "time": "2026-12-15T08:45:00+00:00",
-      "cat": "nehoda",
-      "region": "trenciansky",
-      "src": "trencinak.sk",
-      "image": "https://www.trencinak.sk/assets/images/tn/articles/img-1/sablona-nehoda-3-sneh.webp"
-    },
-    {
-      "title": "V obci na Orave začalo horieť smetiarske auto. Obyvateľka upozorňuje na chybu, ktorej sa môže dopustiť každý",
-      "link": "https://www.zilinak.sk/clanky/44689/v-obci-na-orave-zacalo-horiet-smetiarske-auto-obyvatelka-upozornuje-na-chybu-ktorej-sa-moze-dopustit-kazdy",
-      "time": "2026-12-15T08:00:00+00:00",
-      "cat": "poziar",
-      "region": "zilinsky",
-      "src": "zilinak.sk",
-      "image": "https://www.zilinak.sk/assets/images/za/articles/img-1/2026-12/1797319171-v-obci-na-orave-zacalo-horiet-smetiarske-auto-obyvatelka-upozornuje-na-chybu-ktorej-sa-moze-dopustit-kazdy.webp"
-    },
-    {
-      "title": "Vodiči, zvýšte opatrnosť! Na R1 medzi Nitrou a Trnavou došlo k hromadnej nehode i k zrážke dvoch áut",
-      "link": "https://www.trnavak.sk/clanky/13330/vodici-zvyste-opatrnost-na-r1-medzi-nitrou-a-trnavou-doslo-k-hromadnej-nehode-i-k-zrazke-dvoch-aut",
-      "time": "2026-12-15T07:08:00+00:00",
-      "cat": "nehoda",
-      "region": "trnavsky",
-      "src": "trnavak.sk",
-      "image": "https://www.trnavak.sk/assets/images/tt/articles/img-1/2026-12/1797321835-vodici-zvyste-opatrnost-na-r1-medzi-nitrou-a-trnavou-doslo-k-hromadnej-nehode-i-k-zrazke-dvoch-aut.webp"
-    },
-    {
-      "title": "V Prešove robí vrásky na čele vodičom dopravná nehoda. O nič lepšie to nie je ani v okolí mesta, jazdite opatrne",
-      "link": "https://www.presovak.sk/clanky/16730/v-presove-robi-vrasky-na-cele-vodicom-dopravna-nehoda-o-nic-lepsie-to-nie-je-ani-v-okoli-mesta-jazdite-opatrne",
-      "time": "2026-12-15T07:03:00+00:00",
-      "cat": "nehoda",
-      "region": "presovsky",
-      "src": "presovak.sk",
-      "image": "https://www.presovak.sk/assets/images/po/articles/img-1/sablona-nehoda-3-sneh.webp"
-    },
-    {
-      "title": "Šoférov v Bratislavskom kraji čakajú zdržania. Počkáte si pre nehodu pri Malackách aj pre kolóny v Bratislave",
-      "link": "https://www.bratislavak.sk/clanky/16863/soferov-v-bratislavskom-kraji-cakaju-zdrzania-pockate-si-pre-nehodu-pri-malackach-aj-pre-kolony-v-bratislave",
-      "time": "2026-12-15T06:26:00+00:00",
-      "cat": "nehoda",
-      "region": "bratislavsky",
-      "src": "bratislavak.sk",
-      "image": "https://www.bratislavak.sk/assets/images/ba/articles/img-1/2026-12/1797315974-soferov-v-bratislavskom-kraji-cakaju-zdrzania-pockate-si-pre-nehodu-pri-malackach-aj-pre-kolony-v-bratislave.webp"
+      "src": "aktuality.sk",
+      "image": "https://img.aktuality.sk/foto/auta-stoja-na-dialnici-d1-po-hromadnej-dopravnej-nehode-pri-liptovskom-hradku/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/_SJktkqTURBXy9iNDVhZjVjNTlkZTcwNjNjYTQ1MzQ0MzBhOTZiYWE5Yy5qcGVnkpUDAHPNCADNBICVAs0H0ADCww?st=saUkqHH-0ZAL75lIaa_ivYzZlViCJA5Ev2PyRzVsavs&ts=1797375600&e=0"
     }
   ]
 }

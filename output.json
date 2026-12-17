@@ -1,17 +1,8 @@
 {
-  "generated_at": "2026-12-17T16:03:00.111749+00:00",
+  "generated_at": "2026-12-17T20:26:37.711343+00:00",
   "max_age_hours": 12,
-  "count": 3,
+  "count": 1,
   "items": [
-    {
-      "title": "NEVIDELI STE JU? Pátrajú po 37-ročnej Anne Klackovej zo Žiliny",
-      "link": "https://www.teraz.sk/regiony/nevideli-ste-ju-patraju-po-37-rocnej/1016308-clanok.html",
-      "time": "2026-12-17T13:06:00+00:00",
-      "cat": "patranie",
-      "region": "zilinsky",
-      "src": "teraz.sk",
-      "image": null
-    },
     {
       "title": "Akoby sa pod zem prepadli. V okolí Žiliny záhadne zmizli dve mladé ženy v priebehu pár hodín. Jedna aj s ľahko poznateľným autom",
       "link": "https://www.pravda.sk/spravy/regiony/clanok/2100229-akoby-sa-pod-zem-prepadli-v-okoli-ziliny-zmizli-dve-mlade-zeny-v-priebehu-par-hodin-jedna-aj-s-lahko-poznatelnym-autom?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
@@ -20,15 +11,6 @@
       "region": "zilinsky",
       "src": "spravy.pravda.sk",
       "image": "https://prvd.sk/cdn/2026/12/17/2578121/4x3-medium/nezvestne-zeny.jpg?v=WOI"
-    },
-    {
-      "title": "Rozsiahly požiar na Liptove narobil škody za 150-tisíc eur. Plamene zasiahli aj garáž s vozidlami",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2099929-rozsiahly-poziar-na-liptove-narobil-skody-za-150-tisic-eur-plamene-zasiahli-aj-garaz-s-vozidlami?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-17T07:39:24+00:00",
-      "cat": "poziar",
-      "region": "zilinsky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/13/2576167/4x3-medium/hasici-poziar.jpg?v=Gh4"
     }
   ]
 }

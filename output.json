@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-17T03:12:55.543024+00:00",
+  "generated_at": "2026-12-17T09:42:57.145504+00:00",
   "max_age_hours": 12,
-  "count": 0,
-  "items": []
+  "count": 2,
+  "items": [
+    {
+      "title": "Rozsiahly požiar na Liptove narobil škody za 150-tisíc eur. Plamene zasiahli aj garáž s vozidlami",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2099929-rozsiahly-poziar-na-liptove-narobil-skody-za-150-tisic-eur-plamene-zasiahli-aj-garaz-s-vozidlami?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-17T07:39:24+00:00",
+      "cat": "poziar",
+      "region": "zilinsky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/13/2576167/4x3-medium/hasici-poziar.jpg?v=Gh4"
+    },
+    {
+      "title": "Katastrofálny požiar na Liptove: Zhorela stolárska dielňa, škoda 150-tisíc eur",
+      "link": "https://www1.pluska.sk/krimi/katastrofalny-poziar-na-liptove-zhorela-stolarska-dielna-skoda-150-tisic-eur",
+      "time": "2026-12-17T00:00:00+00:00",
+      "cat": "poziar",
+      "region": "zilinsky",
+      "src": "www1.pluska.sk",
+      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/b42/b42255d9-8b32-4f7b-90cc-d31cd0b7e78d.webp"
+    }
+  ]
 }

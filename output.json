@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-18T19:51:48.474104+00:00",
+  "generated_at": "2026-12-18T23:09:33.133429+00:00",
   "max_age_hours": 12,
   "count": 2,
   "items": [
+    {
+      "title": "Sobota prinesie veľmi teplé počasie až do 14 stupňov, hmlu a na horách silnú víchricu",
+      "link": "https://www.aktuality.sk/clanok/mYQItr2/sobota-prinesie-velmi-teple-pocasie-az-do-14-stupnov-hmlu-a-na-horach-silnu-vichricu/",
+      "time": "2026-12-18T20:07:00+00:00",
+      "cat": "burka",
+      "region": "zilinsky",
+      "src": "aktuality.sk",
+      "image": "https://img.aktuality.sk/foto/ranna-hmla-v-bratislave/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/nKKktkqTURBXy9kMjRhYWI1MjExZmMwOGZkYmVlYzdlMTUzODI2Y2IwMC5qcGVnkpUDAFrNBkDNA4SVAs0H0ADCww?st=gNGYv88ArzmhsQPjTMkymNyuPkySRCemK8jJ0QPeqMk&ts=1797634800&e=0"
+    },
     {
       "title": "Dopravný kolaps na D1 pri Senci: Vodiči strácajú až 90 minút, nepomáha ani obchádzka",
       "link": "https://www.pravda.sk/spravy/regiony/clanok/2101119-dopravny-kolaps-na-d1-pri-senci-vodici-stracaju-az-90-minut-nepomaha-ani-obchadzka?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
@@ -11,15 +20,6 @@
       "region": "bratislavsky",
       "src": "spravy.pravda.sk",
       "image": "https://prvd.sk/cdn/2010/11/02/4x3-medium/povinne-zmluvne-poistenie-poistenie-auta-pzp-kolona-doprava-dialnica.jpg?v=T/w"
-    },
-    {
-      "title": "Havarijný stav mosta v Košiciach si vynútil zásah krízového štábu. Vodičov čakajú obmedzenia",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2100729-havarijny-stav-mosta-v-kosiciach-si-vynutil-zasah-krizoveho-stabu-vodicov-cakaju-obmedzenia?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-18T08:38:58+00:00",
-      "cat": "nehoda",
-      "region": "kosicky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2025/08/04/4x3-medium/most-je-v-zlom-stave.jpg?v=9uA"
     }
   ]
 }

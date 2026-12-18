@@ -1,25 +1,16 @@
 {
-  "generated_at": "2026-12-18T08:48:41.611992+00:00",
+  "generated_at": "2026-12-18T15:23:37.137658+00:00",
   "max_age_hours": 12,
-  "count": 4,
+  "count": 2,
   "items": [
     {
-      "title": "Mesto Košice pre havarijný stav uzavrelo jeden jazdný pruh mosta na Hlinkovej ulici v smere do mesta",
-      "link": "https://www.aktuality.sk/clanok/MEjj5il/mesto-kosice-pre-havarijny-stav-uzavrelo-jeden-jazdny-pruh-mosta-na-hlinkovej-ulici-v-smere-do-mesta/",
-      "time": "2026-12-18T08:47:00+00:00",
-      "cat": "nehoda",
-      "region": "kosicky",
-      "src": "aktuality.sk",
-      "image": "https://img.aktuality.sk/foto/vodicov-na-kosickej-hlinkovej-ulici-caka-od-piatka-dopravne-obmedzenie/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/BOnktkpTURBXy85OTA5N2JiN2RjNmY4NzRiODY4ZjZmNmJiNDdlNmU2OC5qcGeSlQMAzJTNBUbNAveVAs0H0ADCww?st=Wzq6iJSVPgR3J1g7owRB_hB8NN8qxgHqh5EYagEP4_Q&ts=1797548400&e=0"
-    },
-    {
-      "title": "Dopravná nehoda dvoch osobných áut v Námestove si vo štvrtok večer vyžiadala troch zranených",
-      "link": "https://www.aktuality.sk/clanok/zichzGI/dopravna-nehoda-dvoch-osobnych-aut-v-namestove-si-vo-stvrtok-vecer-vyziadala-troch-zranenych/",
-      "time": "2026-12-18T08:41:25+00:00",
-      "cat": "nehoda",
-      "region": "zilinsky",
-      "src": "aktuality.sk",
-      "image": "https://img.aktuality.sk/foto/dopravna-nehoda-v-namestove-si-vyziadala-tri-zranene-osoby/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/wsVktkpTURBXy9iYjkwODEyOGQ1NTYzMWQxZTA0MzQzM2Y5Y2I0MzM2ZS5wbmeSlQMALs0ESc0CaZUCzQfQAMLD?st=XzLLV0yV7F9LbKPzRpcm1yxL8nwF684aVKkQZ1bRgdI&ts=1797548400&e=0"
+      "title": "Raši navštívil Výbor pre nezvestné osoby na Cypre",
+      "link": "https://www.teraz.sk/slovensko/rasi-navstivil-vybor-pre-nezvestne/1016515-clanok.html",
+      "time": "2026-12-18T11:31:00+00:00",
+      "cat": "patranie",
+      "region": null,
+      "src": "teraz.sk",
+      "image": null
     },
     {
       "title": "Havarijný stav mosta v Košiciach si vynútil zásah krízového štábu. Vodičov čakajú obmedzenia",
@@ -29,15 +20,6 @@
       "region": "kosicky",
       "src": "spravy.pravda.sk",
       "image": "https://prvd.sk/cdn/2025/08/04/4x3-medium/most-je-v-zlom-stave.jpg?v=9uA"
-    },
-    {
-      "title": "VÁŽNA NEHODA V NÁMESTOVE: Zranili sa tri osoby",
-      "link": "https://www.teraz.sk/regiony/hazz-dopravna-nehoda-v-namestove-si-v/1016449-clanok.html",
-      "time": "2026-12-18T08:33:00+00:00",
-      "cat": "nehoda",
-      "region": "zilinsky",
-      "src": "teraz.sk",
-      "image": null
     }
   ]
 }

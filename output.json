@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T20:55:08.819333+00:00",
+  "generated_at": "2026-12-20T23:58:50.922787+00:00",
   "max_age_hours": 12,
-  "count": 3,
+  "count": 1,
   "items": [
     {
       "title": "Nitra pripravuje rekonštrukciu amfiteátra pod Zoborom",
@@ -11,24 +11,6 @@
       "region": "nitriansky",
       "src": "teraz.sk",
       "image": null
-    },
-    {
-      "title": "NIČIVÝ POŽIAR: V Stupave zasiahol autobusy, škoda dosiahla 300.000 eur",
-      "link": "https://www.teraz.sk/regiony/nicivy-poziar-v-stupave-zasiahol-aut/1016876-clanok.html",
-      "time": "2026-12-20T11:20:00+00:00",
-      "cat": "poziar",
-      "region": "bratislavsky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Dramatická noc pri Bratislave: V plameňoch skončili tri autobusy aj traktor, škoda je obrovská",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2101655-dramaticka-noc-pri-bratislave-v-plamenoch-skoncili-tri-autobusy-aj-traktor-skoda-je-obrovska?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-20T10:35:13+00:00",
-      "cat": "poziar",
-      "region": "bratislavsky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/20/2579375/4x3-medium/screenshot-k-videu-nocny-poziar-v-stupave-plamene-zasiahli-tri-autobusy-aj-traktor-skody-su-obrovske.jpg?v=iGs"
     }
   ]
 }

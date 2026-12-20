@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-20T07:37:58.806985+00:00",
+  "generated_at": "2026-12-20T13:44:37.760652+00:00",
   "max_age_hours": 12,
-  "count": 0,
-  "items": []
+  "count": 3,
+  "items": [
+    {
+      "title": "NIČIVÝ POŽIAR: V Stupave zasiahol autobusy, škoda dosiahla 300.000 eur",
+      "link": "https://www.teraz.sk/regiony/nicivy-poziar-v-stupave-zasiahol-aut/1016876-clanok.html",
+      "time": "2026-12-20T11:20:00+00:00",
+      "cat": "poziar",
+      "region": "bratislavsky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Nočný požiar v areáli technických služieb v Stupave zasiahol tri autobusy a traktor",
+      "link": "https://www.aktuality.sk/clanok/AHIA8K6/nocny-poziar-v-areali-technickych-sluzieb-v-stupave-zasiahol-tri-autobusy-a-traktor/",
+      "time": "2026-12-20T10:51:33+00:00",
+      "cat": "poziar",
+      "region": "bratislavsky",
+      "src": "aktuality.sk",
+      "image": "https://img.aktuality.sk/foto/ilustracne-foto/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/m_kktkpTURBXy9iZmQzZTg5ZmRkYTE1ZGU3Y2M0MmI3NGRkNjEzOWRhZi5qcGeSlQMAzIzNEZTNCeOVAs0H0ADCww?st=dd2x6tu3IbXDLJt80PKQgTTtu6IhpCjAIF3Odoqeb9M&ts=1797721200&e=0"
+    },
+    {
+      "title": "Dramatická noc pri Bratislave: V plameňoch skončili tri autobusy aj traktor, škoda je obrovská",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2101655-dramaticka-noc-pri-bratislave-v-plamenoch-skoncili-tri-autobusy-aj-traktor-skoda-je-obrovska?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-20T10:35:13+00:00",
+      "cat": "poziar",
+      "region": "bratislavsky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/20/2579375/4x3-medium/screenshot-k-videu-nocny-poziar-v-stupave-plamene-zasiahli-tri-autobusy-aj-traktor-skody-su-obrovske.jpg?v=iGs"
+    }
+  ]
 }

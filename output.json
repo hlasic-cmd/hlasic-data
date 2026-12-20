@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-20T13:44:37.760652+00:00",
+  "generated_at": "2026-12-20T17:56:52.159408+00:00",
   "max_age_hours": 12,
-  "count": 3,
+  "count": 4,
   "items": [
+    {
+      "title": "Nitra pripravuje rekonštrukciu amfiteátra pod Zoborom",
+      "link": "https://www.teraz.sk/regiony/nitra-pripravuje-rekonstrukciu-amfitea/1016909-clanok.html",
+      "time": "2026-12-20T13:55:00+00:00",
+      "cat": "nehoda",
+      "region": "nitriansky",
+      "src": "teraz.sk",
+      "image": null
+    },
     {
       "title": "NIČIVÝ POŽIAR: V Stupave zasiahol autobusy, škoda dosiahla 300.000 eur",
       "link": "https://www.teraz.sk/regiony/nicivy-poziar-v-stupave-zasiahol-aut/1016876-clanok.html",

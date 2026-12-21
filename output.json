@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-20T23:58:50.922787+00:00",
+  "generated_at": "2026-12-21T03:42:12.068301+00:00",
   "max_age_hours": 12,
-  "count": 1,
-  "items": [
-    {
-      "title": "Nitra pripravuje rekonštrukciu amfiteátra pod Zoborom",
-      "link": "https://www.teraz.sk/regiony/nitra-pripravuje-rekonstrukciu-amfitea/1016909-clanok.html",
-      "time": "2026-12-20T13:55:00+00:00",
-      "cat": "nehoda",
-      "region": "nitriansky",
-      "src": "teraz.sk",
-      "image": null
-    }
-  ]
+  "count": 0,
+  "items": []
 }

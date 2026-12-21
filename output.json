@@ -1,25 +1,52 @@
 {
-  "generated_at": "2026-12-21T11:11:59.295445+00:00",
+  "generated_at": "2026-12-21T20:12:13.990278+00:00",
   "max_age_hours": 12,
-  "count": 2,
+  "count": 5,
   "items": [
     {
-      "title": "POŽIAR DOMU V ŠÁROVCIACH: Škoda je 15.000 eur, zranila sa jedna osoba",
-      "link": "https://www.teraz.sk/regiony/poziar-domu-v-sarovciach-sposobil-s/1017031-clanok.html",
-      "time": "2026-12-21T08:45:00+00:00",
-      "cat": "poziar",
-      "region": "nitriansky",
+      "title": "Porucha svetelnej signalizácie v Trnave: Došlo k nej v dôsledku nehody",
+      "link": "https://www.teraz.sk/regiony/porucha-svetelnej-signalizacie-v-trnave/1017197-clanok.html",
+      "time": "2026-12-21T16:43:00+00:00",
+      "cat": "nehoda",
+      "region": "trnavsky",
       "src": "teraz.sk",
       "image": null
     },
     {
-      "title": "HaZZ: Hasiči v Žilinskom kraji zasahovali minulý týždeň 100-krát",
-      "link": "https://www.teraz.sk/regiony/hazz-hasici-v-zilinskom-kraji-zasahov/1017012-clanok.html",
-      "time": "2026-12-21T07:21:00+00:00",
-      "cat": "nehoda",
+      "title": "Až 60 milimetrov zrážok a dohľadnosť len 50 metrov. SHMÚ varuje pred nepriaznivým počasím",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2102617-az-60-milimetrov-zrazok-a-dohladnost-len-50-metrov-shmu-varuje-pred-nepriaznivym-pocasim?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-21T16:33:25+00:00",
+      "cat": "burka",
       "region": "zilinsky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/01/31/4x3-medium/hmla-kamion-riziko-zrazky-video-policia-sr.jpg?v=T/w"
+    },
+    {
+      "title": "Zvolen rieši otázku zabezpečenia protipožiarnej ochrany zámku",
+      "link": "https://www.teraz.sk/regiony/zvolen-riesi-otazku-zabezpecenia-prot/1017215-clanok.html",
+      "time": "2026-12-21T16:10:00+00:00",
+      "cat": "poziar",
+      "region": "banskobystricky",
       "src": "teraz.sk",
       "image": null
+    },
+    {
+      "title": "Hasiči: Vianočné varenie a pečenie prináša riziko požiarov",
+      "link": "https://www.teraz.sk/slovensko/hasici-vianocne-varenie-a-pecenie-p/1017174-clanok.html",
+      "time": "2026-12-21T14:15:00+00:00",
+      "cat": "poziar",
+      "region": null,
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Vo viacerých okresoch platí výstraha pred povodňou z topiaceho sa snehu",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2102403-vo-viacerych-okresoch-plati-vystraha-pred-povodnou-z-topiaceho-sa-snehu?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-21T13:27:40+00:00",
+      "cat": "burka",
+      "region": "trenciansky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2025/04/22/4x3-medium/povoden-babin-orava-burky.jpg?v=1WI"
     }
   ]
 }

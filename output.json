@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-21T03:42:12.068301+00:00",
+  "generated_at": "2026-12-21T11:11:59.295445+00:00",
   "max_age_hours": 12,
-  "count": 0,
-  "items": []
+  "count": 2,
+  "items": [
+    {
+      "title": "POŽIAR DOMU V ŠÁROVCIACH: Škoda je 15.000 eur, zranila sa jedna osoba",
+      "link": "https://www.teraz.sk/regiony/poziar-domu-v-sarovciach-sposobil-s/1017031-clanok.html",
+      "time": "2026-12-21T08:45:00+00:00",
+      "cat": "poziar",
+      "region": "nitriansky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "HaZZ: Hasiči v Žilinskom kraji zasahovali minulý týždeň 100-krát",
+      "link": "https://www.teraz.sk/regiony/hazz-hasici-v-zilinskom-kraji-zasahov/1017012-clanok.html",
+      "time": "2026-12-21T07:21:00+00:00",
+      "cat": "nehoda",
+      "region": "zilinsky",
+      "src": "teraz.sk",
+      "image": null
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T20:12:13.990278+00:00",
+  "generated_at": "2026-12-22T02:05:59.583020+00:00",
   "max_age_hours": 12,
-  "count": 5,
+  "count": 3,
   "items": [
     {
       "title": "Porucha svetelnej signalizácie v Trnave: Došlo k nej v dôsledku nehody",
@@ -11,15 +11,6 @@
       "region": "trnavsky",
       "src": "teraz.sk",
       "image": null
-    },
-    {
-      "title": "Až 60 milimetrov zrážok a dohľadnosť len 50 metrov. SHMÚ varuje pred nepriaznivým počasím",
-      "link": "https://www.pravda.sk/spravy/domace/clanok/2102617-az-60-milimetrov-zrazok-a-dohladnost-len-50-metrov-shmu-varuje-pred-nepriaznivym-pocasim?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-21T16:33:25+00:00",
-      "cat": "burka",
-      "region": "zilinsky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/01/31/4x3-medium/hmla-kamion-riziko-zrazky-video-policia-sr.jpg?v=T/w"
     },
     {
       "title": "Zvolen rieši otázku zabezpečenia protipožiarnej ochrany zámku",
@@ -38,15 +29,6 @@
       "region": null,
       "src": "teraz.sk",
       "image": null
-    },
-    {
-      "title": "Vo viacerých okresoch platí výstraha pred povodňou z topiaceho sa snehu",
-      "link": "https://www.pravda.sk/spravy/domace/clanok/2102403-vo-viacerych-okresoch-plati-vystraha-pred-povodnou-z-topiaceho-sa-snehu?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-21T13:27:40+00:00",
-      "cat": "burka",
-      "region": "trenciansky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2025/04/22/4x3-medium/povoden-babin-orava-burky.jpg?v=1WI"
     }
   ]
 }

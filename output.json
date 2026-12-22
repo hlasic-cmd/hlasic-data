@@ -1,16 +1,25 @@
 {
-  "generated_at": "2026-12-22T08:44:02.171690+00:00",
+  "generated_at": "2026-12-22T16:10:36.617493+00:00",
   "max_age_hours": 12,
-  "count": 1,
+  "count": 2,
   "items": [
     {
-      "title": "Výstraha pred závažnou smogovou situáciou v okrese Revúca stále platí",
-      "link": "https://www.teraz.sk/regiony/vystraha-pred-zavaznou-smogovou-situ/1017288-clanok.html",
-      "time": "2026-12-22T07:11:00+00:00",
-      "cat": "burka",
-      "region": "banskobystricky",
-      "src": "teraz.sk",
-      "image": null
+      "title": "Slovenský politik mal nehodu s električkou. V aute viezol aj syna, poďakoval neznámej žene za pomoc",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2103155-slovensky-politik-mal-nehodu-s-elektrickou-v-aute-viezol-aj-syna-podakoval-neznamej-zene-za-pomoc?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-22T11:50:41+00:00",
+      "cat": "nehoda",
+      "region": "bratislavsky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/22/2587227/4x3-medium/nehoda.jpg?v=OOk"
+    },
+    {
+      "title": "Čierne dni pred Vianocami: Štyri vážne nehody, dva vyhasnuté životy a množstvo zranených, pri Brezne búrala aj sanitka",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2103071-cierne-dni-pred-vianocami-tri-vazne-nehody-dva-vyhasnute-zivoty-policia-vyslala-varovanie?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-22T10:16:05+00:00",
+      "cat": "nehoda",
+      "region": "bratislavsky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/22/2586763/4x3-medium/nehoda-nove-mesto-nad-vahom.jpg?v=jYk"
     }
   ]
 }

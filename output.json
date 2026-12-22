@@ -1,32 +1,14 @@
 {
-  "generated_at": "2026-12-22T02:05:59.583020+00:00",
+  "generated_at": "2026-12-22T08:44:02.171690+00:00",
   "max_age_hours": 12,
-  "count": 3,
+  "count": 1,
   "items": [
     {
-      "title": "Porucha svetelnej signalizácie v Trnave: Došlo k nej v dôsledku nehody",
-      "link": "https://www.teraz.sk/regiony/porucha-svetelnej-signalizacie-v-trnave/1017197-clanok.html",
-      "time": "2026-12-21T16:43:00+00:00",
-      "cat": "nehoda",
-      "region": "trnavsky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Zvolen rieši otázku zabezpečenia protipožiarnej ochrany zámku",
-      "link": "https://www.teraz.sk/regiony/zvolen-riesi-otazku-zabezpecenia-prot/1017215-clanok.html",
-      "time": "2026-12-21T16:10:00+00:00",
-      "cat": "poziar",
+      "title": "Výstraha pred závažnou smogovou situáciou v okrese Revúca stále platí",
+      "link": "https://www.teraz.sk/regiony/vystraha-pred-zavaznou-smogovou-situ/1017288-clanok.html",
+      "time": "2026-12-22T07:11:00+00:00",
+      "cat": "burka",
       "region": "banskobystricky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Hasiči: Vianočné varenie a pečenie prináša riziko požiarov",
-      "link": "https://www.teraz.sk/slovensko/hasici-vianocne-varenie-a-pecenie-p/1017174-clanok.html",
-      "time": "2026-12-21T14:15:00+00:00",
-      "cat": "poziar",
-      "region": null,
       "src": "teraz.sk",
       "image": null
     }

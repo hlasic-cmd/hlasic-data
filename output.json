@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-23T15:09:11.577569+00:00",
+  "generated_at": "2026-12-23T20:36:52.189239+00:00",
   "max_age_hours": 12,
-  "count": 5,
+  "count": 10,
   "items": [
+    {
+      "title": "Hasiči zasahovali pri požiari rodinného domu v Košiciach, nikto sa pri ňom nezranil",
+      "link": "https://korzar.sme.sk/kosice/c/hasici-zasahovali-pri-poziari-rodinneho-domu-v-kosiciach-nikto-sa-pri-nom-nezranil?utm_source=rss&utm_medium=feed&utm_campaign=korzar-rss",
+      "time": "2026-12-23T19:35:21+00:00",
+      "cat": "poziar",
+      "region": "kosicky",
+      "src": "korzar.sme.sk",
+      "image": "https://image.smedata.sk/image/w660-h440/01a2a460-ac33-76bb-a006-dbce864ec9ed.jpg"
+    },
+    {
+      "title": "V Košiciach otvorili most na ulici Slovenskej jednoty ponad Mlynský náhon, pôvodný bol v havarijnom stave",
+      "link": "https://sita.sk/nasadoprava/v-kosiciach-otvorili-most-na-ulici-slovenskej-jednoty-ponad-mlynsky-nahon-povodny-bol-v-havarijnom-stave/",
+      "time": "2026-12-23T18:59:50+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "sita.sk",
+      "image": "https://cdn.sita.sk/sites/32/2026/12/938549354_1545523227775477_3009965612924230522_n-688x387.jpg"
+    },
+    {
+      "title": "Hasiči: Počas štedrovečerných príprav nenechávajte varenie bez dozoru",
+      "link": "https://www.teraz.sk/slovensko/hasici-pocas-stedrovecernej-pripra/1017708-clanok.html",
+      "time": "2026-12-23T17:06:00+00:00",
+      "cat": "poziar",
+      "region": null,
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Výstraha pred závažnou smogovou situáciou pri Jelšave naďalej platí",
+      "link": "https://www.teraz.sk/regiony/vystraha-pred-zavaznou-smogovou-situ/1017703-clanok.html",
+      "time": "2026-12-23T16:36:00+00:00",
+      "cat": "burka",
+      "region": "banskobystricky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Trápenie nábytkárov pokračuje. Žilinský Fines kedysi prežil aj ničivý požiar, teraz ho ohrozujú dlhy",
+      "link": "https://dennikn.sk/6462889/trapenie-nabytkarov-pokracuje-zilinsky-fines-kedysi-prezil-aj-nicivy-poziar-teraz-ho-ohrozuju-dlhy/",
+      "time": "2026-12-23T16:30:33+00:00",
+      "cat": "poziar",
+      "region": "zilinsky",
+      "src": "dennikn.sk",
+      "image": "https://img.dennikn.sk/wp-static/2026/12/bbsmall1.jpg?w=450&amp;h=300&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;s=4348a5f5a13365ff3692a6530865ae1e"
+    },
     {
       "title": "Jelšava sa dusí v smogu. Primátor varuje, že podobný problém môžu mať aj ďalšie obce",
       "link": "https://www.pravda.sk/spravy/regiony/clanok/2103927-jelsava-sa-dusi-v-smogu-primator-varuje-ze-podobny-problem-mozu-mat-aj-dalsie-obce?utm_source=pravda&utm_medium=rss&utm_campaign=rss",

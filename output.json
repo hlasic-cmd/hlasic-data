@@ -1,6 +1,52 @@
 {
-  "generated_at": "2026-12-23T07:37:46.070225+00:00",
+  "generated_at": "2026-12-23T15:09:11.577569+00:00",
   "max_age_hours": 12,
-  "count": 0,
-  "items": []
+  "count": 5,
+  "items": [
+    {
+      "title": "Jelšava sa dusí v smogu. Primátor varuje, že podobný problém môžu mať aj ďalšie obce",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2103927-jelsava-sa-dusi-v-smogu-primator-varuje-ze-podobny-problem-mozu-mat-aj-dalsie-obce?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-23T13:42:04+00:00",
+      "cat": "burka",
+      "region": "banskobystricky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2024/09/13/4x3-medium/jelsava_03.jpg?v=WbM"
+    },
+    {
+      "title": "V Bratislave pri nehode s električkou sa ľahko zranila 72-ročná žena",
+      "link": "https://www.teraz.sk/regiony/v-bratislave-pri-nehode-s-elektrickou-s/1017670-clanok.html",
+      "time": "2026-12-23T13:37:00+00:00",
+      "cat": "nehoda",
+      "region": "bratislavsky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Havária potrubia odstavila vodu v Košiciach aj okolí. Bez dodávok zostali dve mestské časti a tri obce",
+      "link": "https://korzar.sme.sk/kosice/c/havaria-potrubia-odstavila-vodu-v-kosiciach-aj-okoli-bez-dodavok-zostali-dve-mestske-casti-a-tri-obce?utm_source=rss&utm_medium=feed&utm_campaign=korzar-rss",
+      "time": "2026-12-23T11:23:28+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "korzar.sme.sk",
+      "image": "https://image.smedata.sk/image/w660-h440/1ef860f7-75a9-6dc8-999f-599c06f35984.jpg"
+    },
+    {
+      "title": "Havária vodovodu v Košiciach: Časť mesta a tri okolité obce zostali bez pitnej vody",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2103801-neprijemne-prekvapenie-den-pred-stedrym-dnom-v-kosiciach-a-okoli-netecie-pitna-voda?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-23T11:16:27+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2019/07/23/4x3-medium/vychodoslovenska-vodarenska-spolocnost.jpg?v=7tM"
+    },
+    {
+      "title": "Peter (61) odišiel z domu a viac sa neozval. Rozsiahle pátranie komplikuje nepriaznivé počasie",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2103677-peter-61-odisiel-z-domu-a-viac-sa-neozval-rozsiahle-patranie-komplikuje-nepriaznive-pocasie?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-23T09:00:00+00:00",
+      "cat": "patranie",
+      "region": "trenciansky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/23/2591535/4x3-medium/policia-auto-policajne-patranie.jpg?v=1Es"
+    }
+  ]
 }

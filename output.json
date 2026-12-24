@@ -1,25 +1,34 @@
 {
-  "generated_at": "2026-12-24T06:44:12.348789+00:00",
+  "generated_at": "2026-12-24T14:23:44.791568+00:00",
   "max_age_hours": 12,
-  "count": 2,
+  "count": 3,
   "items": [
     {
-      "title": "Hasiči zasahovali pri požiari rodinného domu v Košiciach, nikto sa pri ňom nezranil",
-      "link": "https://korzar.sme.sk/kosice/c/hasici-zasahovali-pri-poziari-rodinneho-domu-v-kosiciach-nikto-sa-pri-nom-nezranil?utm_source=rss&utm_medium=feed&utm_campaign=korzar-rss",
-      "time": "2026-12-23T19:35:21+00:00",
+      "title": "Pred Vianocami prišli o syna aj o dom, ľudia ich nenechali bez pomoci – FOTO",
+      "link": "https://sita.sk/pred-vianocami-prisli-o-syna-aj-o-dom-ludia-ich-nenechali-bez-pomoci-foto/",
+      "time": "2026-12-24T12:11:25+00:00",
       "cat": "poziar",
-      "region": "kosicky",
-      "src": "korzar.sme.sk",
-      "image": "https://image.smedata.sk/image/w660-h440/01a2a460-ac33-76bb-a006-dbce864ec9ed.jpg"
+      "region": "trnavsky",
+      "src": "sita.sk",
+      "image": "https://cdn.sita.sk/sites/32/2026/12/poziar-domu-v-dolnom-dubovom-v-okrese-trnava-688x387.jpg"
     },
     {
-      "title": "V Košiciach otvorili most na ulici Slovenskej jednoty ponad Mlynský náhon, pôvodný bol v havarijnom stave",
-      "link": "https://sita.sk/nasadoprava/v-kosiciach-otvorili-most-na-ulici-slovenskej-jednoty-ponad-mlynsky-nahon-povodny-bol-v-havarijnom-stave/",
-      "time": "2026-12-23T18:59:50+00:00",
-      "cat": "nehoda",
+      "title": "NEVIDELI STE HO? Pátrajú po nezvestnom 26-ročnom Filipovi z Trenčína",
+      "link": "https://www.teraz.sk/regiony/nevideli-ste-ho-patraju-po-nezvestnom/1017831-clanok.html",
+      "time": "2026-12-24T11:42:00+00:00",
+      "cat": "patranie",
+      "region": "trenciansky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Požiar v obci Bracovce, rozšíril sa z adventného venca",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2104223-poziar-v-obci-bracovce-rozsiril-sa-z-adventneho-venca?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-24T10:27:46+00:00",
+      "cat": "poziar",
       "region": "kosicky",
-      "src": "sita.sk",
-      "image": "https://cdn.sita.sk/sites/32/2026/12/938549354_1545523227775477_3009965612924230522_n-688x387.jpg"
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/24/2591833/4x3-medium/poziar-bracovce.jpg?v=T/w"
     }
   ]
 }

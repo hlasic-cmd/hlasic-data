@@ -1,6 +1,43 @@
 {
-  "generated_at": "2026-12-25T05:04:50.956013+00:00",
+  "generated_at": "2026-12-25T12:03:06.314247+00:00",
   "max_age_hours": 12,
-  "count": 0,
-  "items": []
+  "count": 4,
+  "items": [
+    {
+      "title": "Zdravotní záchranári zasahovali počas Štedrého dňa v 1637 prípadoch",
+      "link": "https://www.teraz.sk/slovensko/zdravotni-zachranari-zasahovali-poca/1017955-clanok.html",
+      "time": "2026-12-25T11:40:00+00:00",
+      "cat": "zasah",
+      "region": "presovsky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Štedrý deň poznačili požiare, nehody aj tragédia. Hasiči zasahovali 76-krát, na cestách vyhasol ľudský život",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2104517-stedry-den-poznacili-poziare-nehody-aj-tragedia-hasici-zasahovali-76-krat-na-cestach-vyhasol-ludsky-zivot?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-25T11:16:08+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/10/29/2554469/4x3-medium/hasicska-zachranna-sluzba-sanitka-hazz-hasici.jpg?v=U4g"
+    },
+    {
+      "title": "Polícia počas Štedrého dňa bola privolaná k 15 nehodám",
+      "link": "https://www.teraz.sk/slovensko/policia-pocas-stedreho-dna-bola-pri/1017946-clanok.html",
+      "time": "2026-12-25T11:03:00+00:00",
+      "cat": "nehoda",
+      "region": "presovsky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Tragédia na Štedrý deň v Prešovskom kraji. Chodkyňa prišla o život pri dopravnej nehode",
+      "link": "https://korzar.sme.sk/presov/c/tragedia-na-stedry-den-v-presovskom-kraji-chodkyna-prisla-o-zivot-pri-dopravnej-nehode?utm_source=rss&utm_medium=feed&utm_campaign=korzar-rss",
+      "time": "2026-12-25T10:46:31+00:00",
+      "cat": "nehoda",
+      "region": "presovsky",
+      "src": "korzar.sme.sk",
+      "image": "https://image.smedata.sk/image/w660-h440/01a25b08-f840-74fa-a862-1d08b7e19225.jpg"
+    }
+  ]
 }

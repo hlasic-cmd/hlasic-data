@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T20:03:04.554462+00:00",
+  "generated_at": "2026-12-25T00:01:22.444353+00:00",
   "max_age_hours": 12,
-  "count": 3,
+  "count": 1,
   "items": [
     {
       "title": "Pred Vianocami prišli o syna aj o dom, ľudia ich nenechali bez pomoci – FOTO",
@@ -11,24 +11,6 @@
       "region": "trnavsky",
       "src": "sita.sk",
       "image": "https://cdn.sita.sk/sites/32/2026/12/poziar-domu-v-dolnom-dubovom-v-okrese-trnava-688x387.jpg"
-    },
-    {
-      "title": "NEVIDELI STE HO? Pátrajú po nezvestnom 26-ročnom Filipovi z Trenčína",
-      "link": "https://www.teraz.sk/regiony/nevideli-ste-ho-patraju-po-nezvestnom/1017831-clanok.html",
-      "time": "2026-12-24T11:42:00+00:00",
-      "cat": "patranie",
-      "region": "trenciansky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Požiar v obci Bracovce, rozšíril sa z adventného venca",
-      "link": "https://www.pravda.sk/spravy/domace/clanok/2104223-poziar-v-obci-bracovce-rozsiril-sa-z-adventneho-venca?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-24T10:27:46+00:00",
-      "cat": "poziar",
-      "region": "kosicky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/24/2591833/4x3-medium/poziar-bracovce.jpg?v=T/w"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T19:41:18.856823+00:00",
+  "generated_at": "2026-12-26T23:00:15.498728+00:00",
   "max_age_hours": 12,
-  "count": 4,
+  "count": 2,
   "items": [
     {
       "title": "VÁŽNA NEHODA PRI RIMAVSKEJ SOBOTE: Zranilo sa viacero ľudí",
@@ -20,24 +20,6 @@
       "region": "banskobystricky",
       "src": "spravy.pravda.sk",
       "image": "https://prvd.sk/cdn/2026/12/21/2581135/4x3-medium/dopravna-nehoda-pezinok.jpg?v=T/w"
-    },
-    {
-      "title": "Záchranári zasahovali počas Prvého sviatku vianočného 1747-krát",
-      "link": "https://www.teraz.sk/slovensko/zachranari-zasahovali-pocas-prveho-s/1018060-clanok.html",
-      "time": "2026-12-26T10:01:00+00:00",
-      "cat": "zasah",
-      "region": null,
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Hasiči zasahujú pri požiari chaty v Turci, škoda je 350-tisíc eur",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2104823-hasici-zasahuju-pri-poziari-chaty-v-turci-skoda-je-350-tisic-eur?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-26T09:04:19+00:00",
-      "cat": "poziar",
-      "region": "zilinsky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/26/2593609/4x3-medium/poziar-chaty.jpg?v=G1w"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T15:40:04.619186+00:00",
+  "generated_at": "2026-12-26T19:41:18.856823+00:00",
   "max_age_hours": 12,
-  "count": 6,
+  "count": 4,
   "items": [
     {
       "title": "VÁŽNA NEHODA PRI RIMAVSKEJ SOBOTE: Zranilo sa viacero ľudí",
@@ -27,24 +27,6 @@
       "time": "2026-12-26T10:01:00+00:00",
       "cat": "zasah",
       "region": null,
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Odišiel z domu na bicykli a odvtedy sa neozval. Polícia pátra po nezvestnom seniorovi z Bytče",
-      "link": "https://www.aktuality.sk/clanok/MyStBPe/policia-patra-po-73-rocnom-ladislavovi-z-bytce-na-prvy-sviatok-vianocny-odisiel-z-domu-a-nevratil-sa/",
-      "time": "2026-12-26T09:53:09+00:00",
-      "cat": "patranie",
-      "region": "zilinsky",
-      "src": "aktuality.sk",
-      "image": "https://img.aktuality.sk/foto/ilustracna-snimka/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/2ckktkpTURBXy8yN2Q3MTI3NTU4OTVlNmZkNGJlZTkwNzRkOTNlZmZjYS5qcGeSlQMAzIzNEZTNCeOVAs0H0ADCww?st=1qucowQYvK8eCMZ3I8evBMqw_3GRDLfXKwqNkJaNHfI&ts=1798239600&e=0"
-    },
-    {
-      "title": "Hasiči zasahujú pri požiari chaty v obci Turčianske Jaseno",
-      "link": "https://www.teraz.sk/regiony/hasici-zasahuju-pri-poziari-chaty-v-o/1018047-clanok.html",
-      "time": "2026-12-26T09:08:00+00:00",
-      "cat": "poziar",
-      "region": "zilinsky",
       "src": "teraz.sk",
       "image": null
     },

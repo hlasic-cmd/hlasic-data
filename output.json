@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-12-26T09:12:51.562079+00:00",
+  "generated_at": "2026-12-26T15:40:04.619186+00:00",
   "max_age_hours": 12,
-  "count": 3,
+  "count": 6,
   "items": [
+    {
+      "title": "VÁŽNA NEHODA PRI RIMAVSKEJ SOBOTE: Zranilo sa viacero ľudí",
+      "link": "https://www.teraz.sk/regiony/vazna-nehoda-pri-rimavskej-sobote-zra/1018107-clanok.html",
+      "time": "2026-12-26T15:12:00+00:00",
+      "cat": "nehoda",
+      "region": "banskobystricky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Pri dopravnej nehode troch áut pri Rimavskej Sobote sa zranilo viacero osôb",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2104985-pri-dopravnej-nehode-troch-aut-pri-rimavskej-sobote-sa-zranilo-viacero-osob?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-26T14:33:29+00:00",
+      "cat": "nehoda",
+      "region": "banskobystricky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/21/2581135/4x3-medium/dopravna-nehoda-pezinok.jpg?v=T/w"
+    },
+    {
+      "title": "Záchranári zasahovali počas Prvého sviatku vianočného 1747-krát",
+      "link": "https://www.teraz.sk/slovensko/zachranari-zasahovali-pocas-prveho-s/1018060-clanok.html",
+      "time": "2026-12-26T10:01:00+00:00",
+      "cat": "zasah",
+      "region": null,
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Odišiel z domu na bicykli a odvtedy sa neozval. Polícia pátra po nezvestnom seniorovi z Bytče",
+      "link": "https://www.aktuality.sk/clanok/MyStBPe/policia-patra-po-73-rocnom-ladislavovi-z-bytce-na-prvy-sviatok-vianocny-odisiel-z-domu-a-nevratil-sa/",
+      "time": "2026-12-26T09:53:09+00:00",
+      "cat": "patranie",
+      "region": "zilinsky",
+      "src": "aktuality.sk",
+      "image": "https://img.aktuality.sk/foto/ilustracna-snimka/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/2ckktkpTURBXy8yN2Q3MTI3NTU4OTVlNmZkNGJlZTkwNzRkOTNlZmZjYS5qcGeSlQMAzIzNEZTNCeOVAs0H0ADCww?st=1qucowQYvK8eCMZ3I8evBMqw_3GRDLfXKwqNkJaNHfI&ts=1798239600&e=0"
+    },
     {
       "title": "Hasiči zasahujú pri požiari chaty v obci Turčianske Jaseno",
       "link": "https://www.teraz.sk/regiony/hasici-zasahuju-pri-poziari-chaty-v-o/1018047-clanok.html",
@@ -20,15 +56,6 @@
       "region": "zilinsky",
       "src": "spravy.pravda.sk",
       "image": "https://prvd.sk/cdn/2026/12/26/2593609/4x3-medium/poziar-chaty.jpg?v=G1w"
-    },
-    {
-      "title": "Od zmiznutia Polákovej bratranca ubehol rok a pol: Prehovoril jeho otec. Dôvodom mohlo byť…",
-      "link": "https://www1.pluska.sk/soubiznis/od-zmiznutia-polakovej-bratranca-ubehol-rok-a-pol-prehovoril-jeho-otec-dovodom-mohlo-byt",
-      "time": "2026-12-26T00:00:00+00:00",
-      "cat": "patranie",
-      "region": "bratislavsky",
-      "src": "www1.pluska.sk",
-      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/564/56464fbb-fefb-4913-9dc4-fe9c5dffa0b4.webp"
     }
   ]
 }

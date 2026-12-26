@@ -1,25 +1,34 @@
 {
-  "generated_at": "2026-12-26T02:56:14.148521+00:00",
+  "generated_at": "2026-12-26T09:12:51.562079+00:00",
   "max_age_hours": 12,
-  "count": 2,
+  "count": 3,
   "items": [
     {
-      "title": "Naháňačka dvoch BMW sa skončila vážnou nehodou. Doplatila na to aj posádka zdravotnej služby",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2104625-nahanacka-dvoch-bmw-sa-skoncila-vaznou-nehodou-doplatila-na-to-aj-posadka-zdravotnej-sluzby?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-25T17:01:22+00:00",
-      "cat": "nehoda",
-      "region": "kosicky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/25/2593511/4x3-medium/cecejovce-nehoda-zrazka-zachranka-sanitka.jpg?v=aik"
+      "title": "Hasiči zasahujú pri požiari chaty v obci Turčianske Jaseno",
+      "link": "https://www.teraz.sk/regiony/hasici-zasahuju-pri-poziari-chaty-v-o/1018047-clanok.html",
+      "time": "2026-12-26T09:08:00+00:00",
+      "cat": "poziar",
+      "region": "zilinsky",
+      "src": "teraz.sk",
+      "image": null
     },
     {
-      "title": "Tragédia na Štedrý večer v Poprade: Po zrážke s autom zomrela 53-ročná chodkyňa",
-      "link": "https://www.aktuality.sk/clanok/yQ4gDvN/tragedia-na-stedry-vecer-v-poprade-po-zrazke-s-autom-zomrela-53-rocna-chodkyna/",
-      "time": "2026-12-25T16:29:30+00:00",
-      "cat": "nehoda",
-      "region": "presovsky",
-      "src": "aktuality.sk",
-      "image": "https://img.aktuality.sk/foto/policia-ilustracna-snimka/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/u4EktkpTURBXy9lNWY5Mzg3OGU0MzFhMjcxZDVjNmE3MGIxMmM5NTZlYy5qcGeSlQMAzIzNEZTNCeOVAs0H0ADCww?st=K3HdqZnV84cBb7ZtGtifoCH4AQbPDA-sCQuhymw0yks&ts=1798239600&e=0"
+      "title": "Hasiči zasahujú pri požiari chaty v Turci, škoda je 350-tisíc eur",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2104823-hasici-zasahuju-pri-poziari-chaty-v-turci-skoda-je-350-tisic-eur?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-26T09:04:19+00:00",
+      "cat": "poziar",
+      "region": "zilinsky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/26/2593609/4x3-medium/poziar-chaty.jpg?v=G1w"
+    },
+    {
+      "title": "Od zmiznutia Polákovej bratranca ubehol rok a pol: Prehovoril jeho otec. Dôvodom mohlo byť…",
+      "link": "https://www1.pluska.sk/soubiznis/od-zmiznutia-polakovej-bratranca-ubehol-rok-a-pol-prehovoril-jeho-otec-dovodom-mohlo-byt",
+      "time": "2026-12-26T00:00:00+00:00",
+      "cat": "patranie",
+      "region": "bratislavsky",
+      "src": "www1.pluska.sk",
+      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/564/56464fbb-fefb-4913-9dc4-fe9c5dffa0b4.webp"
     }
   ]
 }

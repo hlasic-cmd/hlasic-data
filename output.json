@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-27T15:43:24.335418+00:00",
+  "generated_at": "2026-12-27T20:01:05.795712+00:00",
   "max_age_hours": 12,
   "count": 4,
   "items": [
+    {
+      "title": "Tragická nehoda na východe Slovenska: Jeden človek zahynul, ďalší utrpeli zranenia",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2105445-tragicka-nehoda-na-vychode-slovenska-jeden-clovek-zahynul-dalsi-utrpeli-zranenia?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-27T16:36:47+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/27/2595181/4x3-medium/nehoda-auto.png?v=fbU"
+    },
+    {
+      "title": "Tragická nehoda pri Sobranciach si vyžiadala jeden ľudský život, zranení zostávajú v opatere lekárov",
+      "link": "https://www.aktuality.sk/clanok/DD1SfVe/tragicka-nehoda-pri-sobranciach-si-vyziadala-jeden-ludsky-zivot-zraneni-zostavaju-v-opatere-lekarov/",
+      "time": "2026-12-27T15:52:50+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "aktuality.sk",
+      "image": "https://img.aktuality.sk/foto/tragicka-dopravna-nehoda-v-okrese-sobrance/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/F9BktkpTURBXy85NWFmMjMxZWE0YTZiNzgxNWM5YTZkZGFhOGQ1ZGEwNi5qcGeSlQNpzQP2zQcszQQJlQLNB9AAwsM?st=cTsCvDQ6wZit_3Q1jJa6IyBhGrZY4S75wKWu38XoBI0&ts=1798326000&e=0"
+    },
     {
       "title": "Počas vianočných sviatkov zasahovali hasiči 203-krát",
       "link": "https://www.teraz.sk/slovensko/pocas-vianocnych-sviatkov-zasahovali/1018205-clanok.html",
@@ -20,24 +38,6 @@
       "region": null,
       "src": "teraz.sk",
       "image": null
-    },
-    {
-      "title": "Zrážka s autom: V Leviciach zomrela chodkyňa, vodič z miesta ušiel",
-      "link": "https://www.teraz.sk/regiony/zrazka-s-autom-v-leviciach-zomrela-ch/1018184-clanok.html",
-      "time": "2026-12-27T09:08:00+00:00",
-      "cat": "nehoda",
-      "region": "nitriansky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Bezcharakterný vodič zabíjal v Leviciach: Mladú ženu zrazil na priechode pre chodcov, z miesta nehody ušiel",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2105231-tragedia-v-leviciach-mlada-zena-26-prisla-o-zivot-na-priechode-pre-chodcov-vodic-z-miesta-nehody-usiel?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-27T08:57:58+00:00",
-      "cat": "nehoda",
-      "region": "nitriansky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/27/2595127/4x3-medium/980482043-1910546423596630-305537632191368365-n.jpg?v=T/w"
     }
   ]
 }

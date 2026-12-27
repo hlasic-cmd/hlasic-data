@@ -1,16 +1,43 @@
 {
-  "generated_at": "2026-12-27T08:50:27.967414+00:00",
+  "generated_at": "2026-12-27T15:43:24.335418+00:00",
   "max_age_hours": 12,
-  "count": 1,
+  "count": 4,
   "items": [
     {
-      "title": "Požiar paneláku vo Zvolene. Z bytu utekali so psom a bábätkom v náručí",
-      "link": "https://www1.pluska.sk/krimi/poziar-panelaku-vo-zvolene-z-bytu-utekali-so-psom-a-babatkom-v-naruci",
-      "time": "2026-12-27T00:00:00+00:00",
+      "title": "Počas vianočných sviatkov zasahovali hasiči 203-krát",
+      "link": "https://www.teraz.sk/slovensko/pocas-vianocnych-sviatkov-zasahovali/1018205-clanok.html",
+      "time": "2026-12-27T11:01:00+00:00",
       "cat": "poziar",
+      "region": null,
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Záchranári zasahovali počas Druhého sviatku vianočného 1806-krát",
+      "link": "https://www.teraz.sk/slovensko/zachranari-zasahovali-pocas-druheho/1018188-clanok.html",
+      "time": "2026-12-27T09:16:00+00:00",
+      "cat": "zasah",
+      "region": null,
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Zrážka s autom: V Leviciach zomrela chodkyňa, vodič z miesta ušiel",
+      "link": "https://www.teraz.sk/regiony/zrazka-s-autom-v-leviciach-zomrela-ch/1018184-clanok.html",
+      "time": "2026-12-27T09:08:00+00:00",
+      "cat": "nehoda",
       "region": "nitriansky",
-      "src": "www1.pluska.sk",
-      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/d6d/d6dc56d2-9ea8-4f33-b8bb-58f0e64ff5dc.webp"
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Bezcharakterný vodič zabíjal v Leviciach: Mladú ženu zrazil na priechode pre chodcov, z miesta nehody ušiel",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2105231-tragedia-v-leviciach-mlada-zena-26-prisla-o-zivot-na-priechode-pre-chodcov-vodic-z-miesta-nehody-usiel?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-27T08:57:58+00:00",
+      "cat": "nehoda",
+      "region": "nitriansky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/27/2595127/4x3-medium/980482043-1910546423596630-305537632191368365-n.jpg?v=T/w"
     }
   ]
 }

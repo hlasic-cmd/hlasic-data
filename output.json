@@ -1,25 +1,16 @@
 {
-  "generated_at": "2026-12-27T02:16:11.454054+00:00",
+  "generated_at": "2026-12-27T08:50:27.967414+00:00",
   "max_age_hours": 12,
-  "count": 2,
+  "count": 1,
   "items": [
     {
-      "title": "VÁŽNA NEHODA PRI RIMAVSKEJ SOBOTE: Zranilo sa viacero ľudí",
-      "link": "https://www.teraz.sk/regiony/vazna-nehoda-pri-rimavskej-sobote-zra/1018107-clanok.html",
-      "time": "2026-12-26T15:12:00+00:00",
-      "cat": "nehoda",
-      "region": "banskobystricky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Pri dopravnej nehode troch áut pri Rimavskej Sobote sa zranilo viacero osôb",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2104985-pri-dopravnej-nehode-troch-aut-pri-rimavskej-sobote-sa-zranilo-viacero-osob?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-26T14:33:29+00:00",
-      "cat": "nehoda",
-      "region": "banskobystricky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/21/2581135/4x3-medium/dopravna-nehoda-pezinok.jpg?v=T/w"
+      "title": "Požiar paneláku vo Zvolene. Z bytu utekali so psom a bábätkom v náručí",
+      "link": "https://www1.pluska.sk/krimi/poziar-panelaku-vo-zvolene-z-bytu-utekali-so-psom-a-babatkom-v-naruci",
+      "time": "2026-12-27T00:00:00+00:00",
+      "cat": "poziar",
+      "region": "nitriansky",
+      "src": "www1.pluska.sk",
+      "image": "https://dam.production02.nmh.nmheagle.sk/api/pub/image/640x360/d6d/d6dc56d2-9ea8-4f33-b8bb-58f0e64ff5dc.webp"
     }
   ]
 }

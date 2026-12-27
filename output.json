@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T20:01:05.795712+00:00",
+  "generated_at": "2026-12-27T23:32:22.869189+00:00",
   "max_age_hours": 12,
-  "count": 4,
+  "count": 2,
   "items": [
     {
       "title": "Tragická nehoda na východe Slovenska: Jeden človek zahynul, ďalší utrpeli zranenia",
@@ -19,25 +19,7 @@
       "cat": "nehoda",
       "region": "kosicky",
       "src": "aktuality.sk",
-      "image": "https://img.aktuality.sk/foto/tragicka-dopravna-nehoda-v-okrese-sobrance/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/F9BktkpTURBXy85NWFmMjMxZWE0YTZiNzgxNWM5YTZkZGFhOGQ1ZGEwNi5qcGeSlQNpzQP2zQcszQQJlQLNB9AAwsM?st=cTsCvDQ6wZit_3Q1jJa6IyBhGrZY4S75wKWu38XoBI0&ts=1798326000&e=0"
-    },
-    {
-      "title": "Počas vianočných sviatkov zasahovali hasiči 203-krát",
-      "link": "https://www.teraz.sk/slovensko/pocas-vianocnych-sviatkov-zasahovali/1018205-clanok.html",
-      "time": "2026-12-27T11:01:00+00:00",
-      "cat": "poziar",
-      "region": null,
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Záchranári zasahovali počas Druhého sviatku vianočného 1806-krát",
-      "link": "https://www.teraz.sk/slovensko/zachranari-zasahovali-pocas-druheho/1018188-clanok.html",
-      "time": "2026-12-27T09:16:00+00:00",
-      "cat": "zasah",
-      "region": null,
-      "src": "teraz.sk",
-      "image": null
+      "image": "https://img.aktuality.sk/foto/tragicka-dopravna-nehoda-v-okrese-sobrance/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/F9BktkpTURBXy85NWFmMjMxZWE0YTZiNzgxNWM5YTZkZGFhOGQ1ZGEwNi5qcGeSlQNpzQP2zQcszQQJlQLNB9AAwsM?st=hlTbjZGi15q8cids-t63nQKE1iBhW84kWSKQrOC_z7Y&ts=1798412400&e=0"
     }
   ]
 }

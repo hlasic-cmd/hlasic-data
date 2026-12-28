@@ -1,25 +1,61 @@
 {
-  "generated_at": "2026-12-28T03:08:07.894124+00:00",
+  "generated_at": "2026-12-28T11:12:47.582999+00:00",
   "max_age_hours": 12,
-  "count": 2,
+  "count": 6,
   "items": [
     {
-      "title": "Tragická nehoda na východe Slovenska: Jeden človek zahynul, ďalší utrpeli zranenia",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2105445-tragicka-nehoda-na-vychode-slovenska-jeden-clovek-zahynul-dalsi-utrpeli-zranenia?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-27T16:36:47+00:00",
+      "title": "Silvestrovské oslavy sa v Bratislave odohrajú na troch miestach",
+      "link": "https://www.teraz.sk/regiony/silvestrovske-oslavy-sa-v-bratislave-od/1018388-clanok.html",
+      "time": "2026-12-28T10:37:00+00:00",
+      "cat": "poziar",
+      "region": "bratislavsky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Tragická nehoda pri Sobranciach sa skončila smrťou 64-ročnej ženy. V aute sa viezlo aj malé bábätko",
+      "link": "https://sita.sk/tragicka-nehoda-pri-sobranciach-sa-skoncila-smrtou-64-rocnej-zeny-v-aute-sa-viezlo-aj-male-babatko/",
+      "time": "2026-12-28T10:34:37+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "sita.sk",
+      "image": "https://cdn.sita.sk/sites/32/2026/12/snimka-obrazovky-2026-12-28-o-10-33-10-688x387.jpg"
+    },
+    {
+      "title": "Hasiči v Žilinskom kraji zasahovali minulý týždeň 81-krát",
+      "link": "https://www.teraz.sk/regiony/hasici-v-zilinskom-kraji-zasahovali-mi/1018356-clanok.html",
+      "time": "2026-12-28T09:21:00+00:00",
+      "cat": "nehoda",
+      "region": "nitriansky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Hasiči minulý týždeň zasahovali 531-krát, v 125 prípadoch pre požiare",
+      "link": "https://www.teraz.sk/slovensko/hasici-minuly-tyzden-zasahovali-531/1018349-clanok.html",
+      "time": "2026-12-28T09:08:00+00:00",
+      "cat": "poziar",
+      "region": "nitriansky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "VÁŽNA NEHODA: Pri Sobranciach zomrela žena, zranené je aj batoľa",
+      "link": "https://www.teraz.sk/regiony/pri-nehode-v-okrese-sobrance-zahynula-z/1018330-clanok.html",
+      "time": "2026-12-28T08:09:00+00:00",
+      "cat": "nehoda",
+      "region": "kosicky",
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Tragédia pri Sobranciach: Žena neprežila, zranilo sa aj bábätko. Pod autom našli zrazenú srnu",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2105671-tragedia-pri-sobranciach-zena-neprezila-zranilo-sa-aj-babatko-pod-autom-nasli-zrazenu-srnu?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-28T08:05:37+00:00",
       "cat": "nehoda",
       "region": "kosicky",
       "src": "spravy.pravda.sk",
       "image": "https://prvd.sk/cdn/2026/12/27/2595181/4x3-medium/nehoda-auto.png?v=fbU"
-    },
-    {
-      "title": "Tragická nehoda pri Sobranciach si vyžiadala jeden ľudský život, zranení zostávajú v opatere lekárov",
-      "link": "https://www.aktuality.sk/clanok/DD1SfVe/tragicka-nehoda-pri-sobranciach-si-vyziadala-jeden-ludsky-zivot-zraneni-zostavaju-v-opatere-lekarov/",
-      "time": "2026-12-27T15:52:50+00:00",
-      "cat": "nehoda",
-      "region": "kosicky",
-      "src": "aktuality.sk",
-      "image": "https://img.aktuality.sk/foto/tragicka-dopravna-nehoda-v-okrese-sobrance/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/F9BktkpTURBXy85NWFmMjMxZWE0YTZiNzgxNWM5YTZkZGFhOGQ1ZGEwNi5qcGeSlQNpzQP2zQcszQQJlQLNB9AAwsM?st=hlTbjZGi15q8cids-t63nQKE1iBhW84kWSKQrOC_z7Y&ts=1798412400&e=0"
     }
   ]
 }

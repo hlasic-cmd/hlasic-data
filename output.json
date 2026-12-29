@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-29T11:45:14.525197+00:00",
+  "generated_at": "2026-12-29T19:09:59.950080+00:00",
   "max_age_hours": 12,
   "count": 3,
   "items": [
     {
-      "title": "Nočný požiar rodinného domu v okrese Snina spôsobil škodu za 9-tisíc eur, nikto sa nezranil",
-      "link": "https://www.aktuality.sk/clanok/NBjmtU2/nocny-poziar-rodinneho-domu-v-okrese-snina-sposobil-skodu-za-9-tisic-eur-nikto-sa-nezranil/",
-      "time": "2026-12-29T11:43:55+00:00",
+      "title": "Sedem rodín prišlo počas sviatkov o domov. O strechu nad hlavou prišlo 39 ľudí, polovicu z nich tvoria deti",
+      "link": "https://www.pravda.sk/spravy/regiony/clanok/2106927-sedem-rodin-prislo-pocas-sviatkov-o-domov-o-strechu-nad-hlavou-prislo-39-ludi-polovicu-z-nich-tvoria-deti?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-29T18:51:57+00:00",
       "cat": "poziar",
-      "region": "presovsky",
-      "src": "aktuality.sk",
-      "image": "https://img.aktuality.sk/foto/styria-hasici-zo-sniny-vyrazili-v-pondelok-kratko-pred-polnocou-k-poziaru-rodinneho-domu/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/c2ektkpTURBXy81NjhkYzg1ZGVlZTRmN2UxMzI0MjgzZTU0MjRkYzQ4Ni5qcGeSlQMAzQFjzQYAzQNglQLNB9AAwsM?st=iTMUZCsNphbOjq1UuAH-b-MSSea4cwGgwTPZEWeF_Ls&ts=1798498800&e=0"
+      "region": "banskobystricky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/29/2597489/4x3-medium/jelsava-poziar.jpg?v=KHk"
     },
     {
-      "title": "ZRADNÝ KRUHÁČ? Vodič po nehode odmietol test na alkohol a drogy",
-      "link": "https://www.teraz.sk/regiony/vodic-po-dopravnej-nehode-v-ziline-odm/1018673-clanok.html",
-      "time": "2026-12-29T10:57:00+00:00",
-      "cat": "nehoda",
-      "region": "zilinsky",
+      "title": "Po požiari dvojdomu v Jelšave zostalo bez strechy nad hlavou 39 ľudí",
+      "link": "https://www.teraz.sk/regiony/po-poziari-dvojdomu-v-jelsave-zostalo/1018803-clanok.html",
+      "time": "2026-12-29T18:33:00+00:00",
+      "cat": "poziar",
+      "region": "banskobystricky",
       "src": "teraz.sk",
       "image": null
     },
     {
-      "title": "Rok 2026: Gelnica, Staškov, Kolačkov – nové adresy na mape starých zlyhaní (Pod slnkom Jany Shemesh)",
-      "link": "https://dennikn.sk/6465019/rok-2026-gelnica-staskov-kolackov-nove-adresy-na-mape-starych-zlyhani-pod-slnkom-jany-shemesh/",
-      "time": "2026-12-29T10:00:00+00:00",
+      "title": "Požiar v Jelšave pripravil sedem rodín o strechu nad hlavou, mesto reaguje pomocou",
+      "link": "https://www.aktuality.sk/clanok/4fc6f1l/poziar-pripravil-v-jelsave-o-domov-39-ludi-vratane-20-deti-mesto-riesi-nudzove-ubytovanie-a-pomoc-rodinam/",
+      "time": "2026-12-29T18:31:15+00:00",
       "cat": "poziar",
-      "region": "kosicky",
-      "src": "dennikn.sk",
-      "image": "https://img.dennikn.sk/wp-static/2019/11/2019-11-28-NasimZenam.jpg?w=450&amp;h=300&amp;fit=crop-46-83&amp;fm=jpg&amp;q=85&amp;s=85c863f5941c2661ca6fd211da661ba0"
+      "region": "banskobystricky",
+      "src": "aktuality.sk",
+      "image": "https://img.aktuality.sk/foto/poziar-dvojdomu-v-lokalite-kejdak-v-jelsave-v-okrese-revuca/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/nziktkpTURBXy82ZDk5OGQ1MWIyNjU0MGFmNjQ4OWRiZjMwODQ5YzZlNC5qcGeSlQMAcs0IAM0EgJUCzQfQAMLD?st=NqZMMmHS9SzwV3WfbFNjQqx45jSBMKmf05iooKknG5o&ts=1798498800&e=0"
     }
   ]
 }

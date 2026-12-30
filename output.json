@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-30T06:58:22.458092+00:00",
+  "generated_at": "2026-12-30T14:50:39.789497+00:00",
   "max_age_hours": 12,
-  "count": 0,
-  "items": []
+  "count": 2,
+  "items": [
+    {
+      "title": "Cementom zahádzali gotickú výzdobu, poklad zamurovali. Obnova baziliky odhalila stopy, ktoré mal minulý režim pochovať",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2106819-cementom-zahadzali-goticku-vyzdobu-poklad-zamurovali-obnova-baziliky-odhalila-stopy-ktore-mal-minuly-rezim-pochovat?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2026-12-30T14:00:40+00:00",
+      "cat": "poziar",
+      "region": "trnavsky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2026/12/29/2597437/4x3-medium/kolaz-trnavska-bazilika.jpg?v=T/w"
+    },
+    {
+      "title": "J. Bitala: K požiaru komína dochádza vznietením sadzí a dechtu",
+      "link": "https://www.teraz.sk/slovensko/j-bitala-k-poziaru-komina-dochadza/1018939-clanok.html",
+      "time": "2026-12-30T11:01:00+00:00",
+      "cat": "poziar",
+      "region": null,
+      "src": "teraz.sk",
+      "image": null
+    }
+  ]
 }

@@ -1,25 +1,16 @@
 {
-  "generated_at": "2026-12-31T16:13:39.325456+00:00",
+  "generated_at": "2026-12-31T21:51:37.319305+00:00",
   "max_age_hours": 12,
-  "count": 2,
+  "count": 1,
   "items": [
     {
-      "title": "HaZZ varuje pred požiarmi v dôsledku zlej manipulácie s pyrotechnikou",
-      "link": "https://www.teraz.sk/slovensko/hazz-varuje-pred-poziarmi-v-dosledku-z/1019195-clanok.html",
-      "time": "2026-12-31T10:54:00+00:00",
-      "cat": "poziar",
-      "region": null,
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Ako vlk v Charkive zavýja na letecký poplach a prečo v Topoľčanoch stále veria Ficovi (najlepšie reportáže roka)",
-      "link": "https://dennikn.sk/6469901/ako-vlk-v-charkive-zavyja-na-letecky-poplach-a-preco-v-topolcanoch-stale-veria-ficovi-najlepsie-reportaze-roka/",
-      "time": "2026-12-31T08:27:35+00:00",
-      "cat": "poziar",
-      "region": "nitriansky",
-      "src": "dennikn.sk",
-      "image": "https://img.dennikn.sk/wp-static/2026/12/MixCollage-30-Dec-2026-11-24-AM-1636.jpg?w=450&amp;h=300&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;s=5b48a30c6caa7061c3beb2e9b8135135"
+      "title": "Hromadná nehoda v Giraltovciach: zrážka troch áut na Prešovskej ulici si vyžiadala viacerých zranených",
+      "link": "https://www.aktuality.sk/clanok/1nf7qfi/hromadna-nehoda-v-giraltovciach-zrazka-troch-aut-na-presovskej-ulici-si-vyziadala-viacerych-zranenych/",
+      "time": "2026-12-31T18:01:13+00:00",
+      "cat": "nehoda",
+      "region": "presovsky",
+      "src": "aktuality.sk",
+      "image": "https://img.aktuality.sk/foto/nehoda-troch-vozidiel-v-giraltovciach/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/XjDktkpTURBXy8xYjljY2NlZTI0MDJiNTY5ZTMzZWNmMzg3YzFiNjFlNC5qcGeSlQMAWs0GQM0DhJUCzQfQAMLD?st=RsNrlaiJ5PFLYaMk0R7a2XaXEvsrNakzO39hED5sSAU&ts=1798671600&e=0"
     }
   ]
 }

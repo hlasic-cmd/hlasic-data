@@ -1,34 +1,6 @@
 {
-  "generated_at": "2026-12-31T01:24:21.166653+00:00",
+  "generated_at": "2026-12-31T08:03:06.953122+00:00",
   "max_age_hours": 12,
-  "count": 3,
-  "items": [
-    {
-      "title": "Hasiči bojujú s požiarom v obci Súľov-Hradná, na mieste aj zisťovateľ príčin",
-      "link": "https://www.aktuality.sk/clanok/oksR3u4/hasici-bojuju-s-poziarom-v-obci-sulov-hradna-na-mieste-aj-zistovatel-pricin/",
-      "time": "2026-12-30T15:16:04+00:00",
-      "cat": "poziar",
-      "region": "zilinsky",
-      "src": "aktuality.sk",
-      "image": "https://img.aktuality.sk/foto/hasici-zasahuju-pri-poziari-chaty-v-sulove/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/iPQktkpTURBXy81ODEyMmE5YjQ1MTkwN2JlNzE3YzA1YzA2MWFkNmE3Yi5wbmeSlQMAzQJyzQYAzQNglQLNB9AAwsM?st=T4ZUc_hYsa5zoGBUSoPfamKs6h4R7Zq6kcAFjFQ1kEI&ts=1798671600&e=0"
-    },
-    {
-      "title": "DRÁMA V SÚĽOVE-HRADNEJ:Chatu pohltil požiar, na mieste zasahujú hasiči",
-      "link": "https://www.teraz.sk/regiony/drama-v-sulove-hradnejchatu-pohltil/1019022-clanok.html",
-      "time": "2026-12-30T15:14:00+00:00",
-      "cat": "poziar",
-      "region": "zilinsky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Cementom zahádzali gotickú výzdobu, poklad zamurovali. Obnova baziliky odhalila stopy, ktoré mal minulý režim pochovať",
-      "link": "https://www.pravda.sk/spravy/domace/clanok/2106819-cementom-zahadzali-goticku-vyzdobu-poklad-zamurovali-obnova-baziliky-odhalila-stopy-ktore-mal-minuly-rezim-pochovat?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2026-12-30T14:00:40+00:00",
-      "cat": "poziar",
-      "region": "trnavsky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2026/12/29/2597437/4x3-medium/kolaz-trnavska-bazilika.jpg?v=T/w"
-    }
-  ]
+  "count": 0,
+  "items": []
 }

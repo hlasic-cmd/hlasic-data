@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-31T08:03:06.953122+00:00",
+  "generated_at": "2026-12-31T16:13:39.325456+00:00",
   "max_age_hours": 12,
-  "count": 0,
-  "items": []
+  "count": 2,
+  "items": [
+    {
+      "title": "HaZZ varuje pred požiarmi v dôsledku zlej manipulácie s pyrotechnikou",
+      "link": "https://www.teraz.sk/slovensko/hazz-varuje-pred-poziarmi-v-dosledku-z/1019195-clanok.html",
+      "time": "2026-12-31T10:54:00+00:00",
+      "cat": "poziar",
+      "region": null,
+      "src": "teraz.sk",
+      "image": null
+    },
+    {
+      "title": "Ako vlk v Charkive zavýja na letecký poplach a prečo v Topoľčanoch stále veria Ficovi (najlepšie reportáže roka)",
+      "link": "https://dennikn.sk/6469901/ako-vlk-v-charkive-zavyja-na-letecky-poplach-a-preco-v-topolcanoch-stale-veria-ficovi-najlepsie-reportaze-roka/",
+      "time": "2026-12-31T08:27:35+00:00",
+      "cat": "poziar",
+      "region": "nitriansky",
+      "src": "dennikn.sk",
+      "image": "https://img.dennikn.sk/wp-static/2026/12/MixCollage-30-Dec-2026-11-24-AM-1636.jpg?w=450&amp;h=300&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;s=5b48a30c6caa7061c3beb2e9b8135135"
+    }
+  ]
 }

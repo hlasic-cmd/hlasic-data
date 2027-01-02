@@ -1,23 +1,59 @@
 {
-  "generated_at": "2027-01-02T09:47:55.647051+00:00",
+  "generated_at": "2027-01-02T16:38:32.844331+00:00",
   "max_age_hours": 12,
-  "count": 2,
+  "count": 6,
   "items": [
     {
-      "title": "V okresoch Sobrance a Michalovce platí výstraha pred povodňou",
-      "link": "https://www.teraz.sk/regiony/v-okresoch-sobrance-a-michalovce-plati/1019569-clanok.html",
-      "time": "2027-01-02T07:41:00+00:00",
-      "cat": "burka",
-      "region": "kosicky",
-      "src": "teraz.sk",
-      "image": null
+      "title": "Krátko po polnoci začala vo Zvolene horieť bytovka. Požiar si vyžiadal evakuáciu 14 osôb – FOTO",
+      "link": "https://sita.sk/kratko-po-polnoci-zacala-vo-zvolene-horiet-bytovka-poziar-si-vyziadal-evakuaciu-14-osob-foto/",
+      "time": "2027-01-02T15:35:48+00:00",
+      "cat": "poziar",
+      "region": "banskobystricky",
+      "src": "sita.sk",
+      "image": "https://cdn.sita.sk/sites/32/2027/01/990466042_4736018750020103_3667106244866560435_n-png-e1798898323297-688x387.jpeg"
     },
     {
-      "title": "Mohutná víchrica až orkán: Horskí záchranári upozorňujú návštevníkov",
-      "link": "https://www.teraz.sk/slovensko/mohutna-vichrica-az-orkan-horski-z/1019561-clanok.html",
-      "time": "2027-01-02T07:16:00+00:00",
-      "cat": "burka",
-      "region": null,
+      "title": "Sánkovačka na Bankove sa skončila nehodou, zranil sa pri nej študent",
+      "link": "https://korzar.sme.sk/kosice/c/sankovacka-na-bankove-sa-skoncila-nehodou-zranil-sa-pri-nej-student?utm_source=rss&utm_medium=feed&utm_campaign=korzar-rss",
+      "time": "2027-01-02T15:30:00+00:00",
+      "cat": "nehoda",
+      "region": "nitriansky",
+      "src": "korzar.sme.sk",
+      "image": "https://image.smedata.sk/image/w660-h440/01a2c6c0-081c-7e09-be77-8943e53a418b.jpg"
+    },
+    {
+      "title": "Poplašné hlásenie o bombe v Trenčíne vystrašilo desiatky ľudí, polícia evakuovala celý bytový dom",
+      "link": "https://www.aktuality.sk/clanok/W7myvKJ/mimoriadny-zasah-policie-v-trencine-bytovy-dom-evakuuje-pre-udajny-vybusny-system-nasadia-pyrotechnikov/",
+      "time": "2027-01-02T14:26:16+00:00",
+      "cat": "zasah",
+      "region": "trenciansky",
+      "src": "aktuality.sk",
+      "image": "https://img.aktuality.sk/foto/policia-evakuuje-bytovku-v-trencine-pre-bombovu-hrozbu/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/lY_ktkpTURBXy84OWI2MTY2ZmY3M2FmZDJiNmY5YTk3NThhOTJhYzIyMi5qcGeSlQMAzQKdzQSwzQKjlQLNB9AAwsM?st=VDuinwE1d56lvMVzKZpQF-PIOTPGd8G3dqotPsxi8f0&ts=1798844400&e=0"
+    },
+    {
+      "title": "Poplach v Trenčíne: Polícia evakuovala bytovku pre hrozbu výbuchu, na mieste zadržala muža",
+      "link": "https://www.pravda.sk/spravy/domace/clanok/2109023-poplach-v-trencine-policia-evakuuje-bytovku-pre-hrozbu-vybuchu-na-mieste-zadrzali-muza?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
+      "time": "2027-01-02T14:20:03+00:00",
+      "cat": "zasah",
+      "region": "trenciansky",
+      "src": "spravy.pravda.sk",
+      "image": "https://prvd.sk/cdn/2027/01/02/2601179/4x3-medium/policia-evakuuje-bytovy-dom-v-trencine-pre-nahlaseny-vybusny-system.jpg?v=/9s"
+    },
+    {
+      "title": "Nočný požiar bytového domu vo Zvolene. Evakuovali 14 ľudí, seniorka skončila v nemocnici",
+      "link": "https://www.aktuality.sk/clanok/cArv4Od/nocny-poziar-bytoveho-domu-vo-zvolene-evakuovali-14-ludi-seniorka-skoncila-v-nemocnici/",
+      "time": "2027-01-02T14:09:23+00:00",
+      "cat": "poziar",
+      "region": "banskobystricky",
+      "src": "aktuality.sk",
+      "image": "https://img.aktuality.sk/foto/policia-po-poziari-bytovky-vo-zvolene-evakuovala-14-osob/NTIweDI5Mi9zbWFydC9maWx0ZXJzOmZvcm1hdChqcGcpOnF1YWxpdHkoNzApL2h0dHA6Ly9sb2NhbGhvc3Q6ODEvcHVsc2Ntcy10cmFuc2Zvcm1zLzE=/rpyktkpTURBXy8zZTA3YzhhYjVjMzE2MDMzMzZhMTBlMzBhY2Y0MjM1OS5qcGeSlQMAV80GFM0Da5UCzQfQAMLD?st=LqpHxLIL8mgqMNiQOeosNJJfgyJ1nrp9yKfTv_MVP0I&ts=1798844400&e=0"
+    },
+    {
+      "title": "Požiar v bytovom dome vo Zvolene: Museli evakuovať 14 osôb",
+      "link": "https://www.teraz.sk/regiony/poziar-v-bytovom-dome-vo-zvolene-musel/1019661-clanok.html",
+      "time": "2027-01-02T12:59:00+00:00",
+      "cat": "poziar",
+      "region": "banskobystricky",
       "src": "teraz.sk",
       "image": null
     }

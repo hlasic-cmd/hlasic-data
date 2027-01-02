@@ -1,59 +1,23 @@
 {
-  "generated_at": "2027-01-02T02:57:41.588428+00:00",
+  "generated_at": "2027-01-02T09:47:55.647051+00:00",
   "max_age_hours": 12,
-  "count": 6,
+  "count": 2,
   "items": [
     {
-      "title": "Zo zábavy sa už domov nevrátil. Auto s telom mladého muža našli v nádrži čistiarne odpadových vôd",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2108733-zo-zabavy-sa-uz-domov-nevratil-auto-s-telom-mladeho-muza-nasli-v-nadrzi-cistiarne-odpadovych-vod?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2027-01-01T21:43:40+00:00",
-      "cat": "nehoda",
-      "region": "banskobystricky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2027/01/01/2599767/4x3-medium/auto-v-cisticke.jpg?v=7DY"
-    },
-    {
-      "title": "Hrozivá nehoda: Auto po náraze do stromu skončilo prevrátené v rieke",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2108701-hroziva-nehoda-auto-po-naraze-do-stromu-skoncilo-prevratene-v-rieke?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2027-01-01T19:54:21+00:00",
-      "cat": "nehoda",
-      "region": "kosicky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2027/01/01/2599755/4x3-medium/nehoda-auto.png?v=w6k"
-    },
-    {
-      "title": "SHMÚ: V Jelšave a okolí naďalej platí výstraha pred smogovou situáciou",
-      "link": "https://www.teraz.sk/regiony/shmu-v-jelsave-a-okoli-nadalej-plat/1019515-clanok.html",
-      "time": "2027-01-01T18:49:00+00:00",
+      "title": "V okresoch Sobrance a Michalovce platí výstraha pred povodňou",
+      "link": "https://www.teraz.sk/regiony/v-okresoch-sobrance-a-michalovce-plati/1019569-clanok.html",
+      "time": "2027-01-02T07:41:00+00:00",
       "cat": "burka",
-      "region": "banskobystricky",
+      "region": "kosicky",
       "src": "teraz.sk",
       "image": null
     },
     {
-      "title": "Hasiči v prešovskej nemocnici odstraňovali prsteň z prstu pacienta",
-      "link": "https://www.teraz.sk/regiony/hasici-v-presovskej-nemocnici-odstran/1019512-clanok.html",
-      "time": "2027-01-01T18:40:00+00:00",
-      "cat": "nehoda",
-      "region": "presovsky",
-      "src": "teraz.sk",
-      "image": null
-    },
-    {
-      "title": "Silvester v Prešovskom kraji priniesol vážne zranenia pyrotechnikou, hasiči absolvovali 25 výjazdov",
-      "link": "https://sita.sk/silvester-v-presovskom-kraji-priniesol-vazne-zranenia-pyrotechnikou-hasici-absolvovali-25-vyjazdov/",
-      "time": "2027-01-01T17:23:10+00:00",
-      "cat": "nehoda",
-      "region": "presovsky",
-      "src": "sita.sk",
-      "image": "https://cdn.sita.sk/sites/32/2017/12/thinkstockphotos-499154454-688x387.jpg"
-    },
-    {
-      "title": "DRÁMA V ŽILINE: Byt zachvátil požiar, v nemocnici skončili aj 3 deti",
-      "link": "https://www.teraz.sk/regiony/drama-v-ziline-byt-zachvatil-poziar/1019485-clanok.html",
-      "time": "2027-01-01T15:50:00+00:00",
-      "cat": "poziar",
-      "region": "zilinsky",
+      "title": "Mohutná víchrica až orkán: Horskí záchranári upozorňujú návštevníkov",
+      "link": "https://www.teraz.sk/slovensko/mohutna-vichrica-az-orkan-horski-z/1019561-clanok.html",
+      "time": "2027-01-02T07:16:00+00:00",
+      "cat": "burka",
+      "region": null,
       "src": "teraz.sk",
       "image": null
     }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T22:53:18.830079+00:00",
+  "generated_at": "2027-01-02T02:57:41.588428+00:00",
   "max_age_hours": 12,
-  "count": 7,
+  "count": 6,
   "items": [
     {
       "title": "Zo zábavy sa už domov nevrátil. Auto s telom mladého muža našli v nádrži čistiarne odpadových vôd",
@@ -56,15 +56,6 @@
       "region": "zilinsky",
       "src": "teraz.sk",
       "image": null
-    },
-    {
-      "title": "Útok na záchranára, požiar auta aj bitky. Silvestrovská noc mala v Bratislave aj trpkú príchuť",
-      "link": "https://www.pravda.sk/spravy/regiony/clanok/2108573-utok-na-zachranara-poziar-auta-aj-bitky-silvestrovska-noc-mala-v-bratislave-aj-trpku-prichut?utm_source=pravda&utm_medium=rss&utm_campaign=rss",
-      "time": "2027-01-01T14:51:50+00:00",
-      "cat": "poziar",
-      "region": "bratislavsky",
-      "src": "spravy.pravda.sk",
-      "image": "https://prvd.sk/cdn/2027/01/01/2599683/4x3-medium/silvester-bratislava-novy-rok-hviezdoslavove-namestie.jpg?v=+us"
     }
   ]
 }
